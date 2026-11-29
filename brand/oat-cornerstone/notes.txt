@@ -68,7 +68,7 @@ winter/ — snow variant (dusk, snow on the stone, falling snow); see winter/not
 
 Made from oatCornerstoneBuilding.png by scripts/cornerstone-night.py (numpy/scipy relighting of the
 original pixels; nothing is painted over the stone, so the lettering and texture are the photo's own).
-Colours follow oat-standards standards/design-system.md. Re-run:
+Colours follow the OAT design system. Re-run:
     python3 scripts/cornerstone-night.py spotlight brand/oat-cornerstone/night
     python3 scripts/cornerstone-night.py storm     brand/oat-cornerstone/night
 On the site: <video autoplay muted loop playsinline poster="cornerstone-night-spotlight.png">.
