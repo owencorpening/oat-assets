@@ -14,6 +14,7 @@ Platforms: Command-line tool: GitHub and link-preview cards only.
 |---|---|---|---|---|
 | GitHub social preview | 1280×640 | PNG | exports/github-social-1280x640.png | DONE |
 | Link preview (Open Graph); LinkedIn and X shares | 1200×630 | PNG | exports/og-image-1200x630.png | DONE |
+| Link preview for the site's web demo page (owensappliedthinking.com/tools/fallacy-detector/) | 1200×630 | PNG | exports/og-image-site-1200x630.png | DONE |
 
 ## Motion (motion/)
 | Variant | Still | Loop | Status |

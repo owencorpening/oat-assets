@@ -55,3 +55,12 @@ Drawn in code by the OAT brand-kit generator:
     python3 motion.py BRANDDIR BRANDDIR fallacy-detector   motion/ (needs numpy, scipy, Pillow, ffmpeg)
 Lettering is Source Serif 4 SemiBold and Inter, converted to outlines.
 Made 2026-11-27.
+
+SITE CARD (2026-12-03)
+----------------------
+exports/svg/card-site-1200x630.svg -> exports/og-image-site-1200x630.png is the link preview for the web demo page,
+owensappliedthinking.com/tools/fallacy-detector/ (copied into oat-tools tools/site as brand/fallacy-detector-og.png).
+It is card-1200x630.svg with the description and address redrawn for the page: "Paste a transcript and Claude flags
+the logical fallacies in it." and the site address. Same lettering (Inter Regular, kerned, outlined), same positions.
+The other cards still describe the command-line tool, which is what the GitHub repo is.
+

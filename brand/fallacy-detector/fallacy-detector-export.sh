@@ -38,4 +38,5 @@ ico() {   # ico SOURCE.svg OUT.ico SIZE...
 echo "Fallacy Detector exports -> $OUT"
 ras "card-1280x640.svg" "github-social-1280x640.png" 1280 640
 ras "card-1200x630.svg" "og-image-1200x630.png" 1200 630
-echo "── Complete: 2 exports ──"
+ras "card-site-1200x630.svg" "og-image-site-1200x630.png" 1200 630
+echo "── Complete: 3 exports ──"

@@ -55,3 +55,10 @@ Drawn in code by the OAT brand-kit generator:
     python3 motion.py BRANDDIR BRANDDIR cheatsheets   motion/ (needs numpy, scipy, Pillow, ffmpeg)
 Lettering is Source Serif 4 SemiBold and Inter, converted to outlines.
 Made 2026-11-27.
+
+CHANGED 2026-12-03
+------------------
+exports/svg/card-1200x630.svg (and og-image-1200x630.png): the address line now reads
+owensappliedthinking.com/tools/cheatsheets, the page this card previews on the site, instead of the GitHub address.
+Redrawn in the same lettering (Inter Regular, kerned, outlined) at the same position. The GitHub social card is unchanged.
+
