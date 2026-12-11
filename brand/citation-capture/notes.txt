@@ -1,5 +1,5 @@
-Citation Capture — Brand Asset Notes
-======================================
+Sectionmark (formerly Citation Capture) — Brand Asset Notes
+==========================================================
 
 One-click citation logging for legal research.
 Endorsed OAT tool: wordmark and cards carry "AN OAT TOOL".
@@ -54,4 +54,7 @@ Drawn in code by the OAT brand-kit generator:
     python3 assets.py BRANDDIR BRANDDIR citation-capture   master/, exports/, notes, matrix, script, licence
     python3 motion.py BRANDDIR BRANDDIR citation-capture   motion/ (needs numpy, scipy, Pillow, ffmpeg)
 Lettering is Source Serif 4 SemiBold and Inter, converted to outlines.
-Made 2026-11-27.
+Made 2026-11-27. Renamed Sectionmark 2026-12-11: the name lettering in every SVG was
+re-outlined from Source Serif 4 SemiBold (opsz 60) with the same kerning and position,
+the wordmarks narrowed to fit, and the PNGs and neon copies re-rendered. File names keep
+"citation-capture" so existing links work.
