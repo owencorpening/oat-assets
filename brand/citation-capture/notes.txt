@@ -42,7 +42,7 @@ COLOUR
 
 RULES
 -----
-- Oxblood is darker and cooler than riffkit’s amp red; keep them apart.
+- Oxblood is darker and cooler than Riffkit’s amp red; keep them apart.
 - Clear space around the icon: one lip height (one eighth of the icon).
 - Small sizes (favicons, toolbar, 16–48 px) use the flat tile; the 3D hero is for 256 px and up.
 

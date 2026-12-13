@@ -1,4 +1,4 @@
-# riffkit Resolution Matrix
+# Riffkit Resolution Matrix
 
 Platforms: Linux desktop tool (Windows build in progress) whose phone remote is a web page: freedesktop hicolor icons, a Windows .ico, and favicons and app icons for the remote.
 

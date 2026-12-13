@@ -1,4 +1,4 @@
-riffkit — Brand Asset Notes
+Riffkit — Brand Asset Notes
 =============================
 
 Turn any song into a practice project: stems you can mute, lyrics timed to the music.
@@ -42,7 +42,7 @@ COLOUR
 
 RULES
 -----
-- The name is always lower case: riffkit.
+- The name starts with a capital letter: Riffkit. The repo, file names and the riffkit command stay lower case.
 - Clear space around the icon: one lip height (one eighth of the icon).
 - Small sizes (favicons, toolbar, 16–48 px) use the flat tile; the 3D hero is for 256 px and up.
 
