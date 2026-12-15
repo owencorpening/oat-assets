@@ -1,6 +1,6 @@
 # Search Grid: new icons for the next store upload
 
-Drop these four files into the yt-grid-extension repo's `icons/` folder, replacing the old red-grid files of the same names:
+Drop these four files into the oat-searchgrid repo's `icons/` folder, replacing the old red-grid files of the same names:
 
 | File here | Replaces | Used by manifest.json |
 |---|---|---|
@@ -16,6 +16,6 @@ Store listing images (upload in the Developer Dashboard, Store listing tab):
 - Marquee 1400x560 (optional): ../search-grid-marquee-1400x560.png
 - Store icon: the same icon128.png
 
-Prompt for Claude Code (cc), to paste in ~/dev/yt-grid-extension:
+Prompt for Claude Code (cc), to paste in ~/dev/oat-searchgrid:
 
     Replace icons/icon16.png, icons/icon32.png, icons/icon48.png and icons/icon128.png with the four files I'll put in ~/Downloads/search-grid-icons/ (same names). Bump manifest.json version from 1.2.1 to 1.2.2. Load the unpacked extension, check the toolbar icon and the popup still show, build the store zip the way 1.2.1 was built, commit and push. Then delete ~/Downloads/search-grid-icons/.
