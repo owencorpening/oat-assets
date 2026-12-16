@@ -24,8 +24,8 @@ Platforms: Command-line tool: GitHub and link-preview cards only.
 | night-storm | motion/fallacy-detector-night-storm.png (1536×1024) | motion/fallacy-detector-night-storm.mp4 (1536×1024, H.264, 24 fps, no audio) | DONE |
 | snow | motion/fallacy-detector-snow.png (1536×1024) | motion/fallacy-detector-snow.mp4 (1536×1024, H.264, 24 fps, no audio) | DONE |
 
-## Total exports required: 2
-## Total exports complete: 2
+## Total exports required: 3
+## Total exports complete: 3
 ## Source files captured: 3 of 3
 ## Motion: 4 of 4
 ## Export script: fallacy-detector-export.sh
