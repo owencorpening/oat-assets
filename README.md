@@ -1,3 +1,5 @@
+Brand graphics and product kits: see [brand/README.md](brand/README.md).
+
 
 ### Folder Structure
 
