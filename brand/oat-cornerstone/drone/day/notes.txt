@@ -1,0 +1,23 @@
+To recreate:
+
+Input image: ../oatCornerstoneBuilding.png
+
+Date and plan: Dec 18, 2026, Flow free tier (Veo), https://labs.google/flow
+
+Result: 4 s, 1280×720, ends low rather than overhead; every run comes out a little different.
+
+Click Animate Image
+It should ask for your image, then this prompt:
+
+Cinematic drone shot. Start close on this exact granite cornerstone with brass OAT lettering, then the camera pulls back and rises smoothly, tilting down, revealing the full classical granite building and the plaza around it at dusk. Keep the stone and lettering unchanged. Slow, steady, no cuts.
+
+RECORD (added 2026-12-18)
+-------------------------
+File:         cornerstone-drone-day.mp4 (Flow's download was named Drone_revealing_granite_building.mp4)
+Input image:  oatCornerstoneBuilding.png in brand/oat-cornerstone (../../oatCornerstoneBuilding.png from
+              this folder; the path above was written from the old drone-day/ folder). Checked: the
+              video's first frame matches it (SSIM 0.59; every other oat-cornerstone image 0.28 or less).
+Date:         Dec 18, 2026
+Tool:         Google Flow free tier (Animate Image, Veo), https://labs.google/flow
+Result:       4 s, 1280x720, H.264, 24 fps, with an AAC audio track; the camera ends low rather than
+              overhead.
