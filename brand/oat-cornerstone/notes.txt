@@ -86,3 +86,10 @@ drone/ holds AI-generated drone shots that start on the cornerstone and pull bac
 One folder per version (drone/day/, ...), each with the video and its own notes.txt: input image, date,
 tool, prompt and result.
 drone/day/cornerstone-drone-day.mp4 — daylight, from oatCornerstoneBuilding.png; Google Flow (Veo), 4 s, 1280x720.
+
+Refinement, June 9, 2026 (ChatGPT), concept carried forward:
+- Polished gray granite cornerstone, deep V-cut lettering
+- Large O A T on the first line, thin ruled separator
+- OWEN'S APPLIED THINKING / EST. MMXXV
+- Variant with polished brass inlay in the OAT letters only
+Its strongest suggestion: a true cornerstone set into a massive granite building corner, brass OAT filling most of the face, EST. MMXXV carved as deep as the main letters.
