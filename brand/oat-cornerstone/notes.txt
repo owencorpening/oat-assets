@@ -78,3 +78,11 @@ SQUARE BADGE (added 2026-11-27)
 exports/oat-badge-square-400.png — 400x400 from oatLogoGraniteGold.png with the full "OAT / OWEN'S APPLIED
 THINKING / EST. MMXXV" in frame (granite extended above and below). Replaces oat-badge-large-200.png for new
 graphics, which crops the O and T; the old file is kept for existing links.
+
+
+DRONE VIDEOS (added 2026-12-18)
+-------------------------------
+drone/ holds AI-generated drone shots that start on the cornerstone and pull back to reveal the building.
+One folder per version (drone/day/, ...), each with the video and its own notes.txt: input image, date,
+tool, prompt and result.
+drone/day/cornerstone-drone-day.mp4 — daylight, from oatCornerstoneBuilding.png; Google Flow (Veo), 4 s, 1280x720.
