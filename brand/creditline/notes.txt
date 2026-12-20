@@ -25,6 +25,7 @@ MOTION
 motion/creditline-calm.png / .mp4  — On ink: a slow sheen passes over the hero and its brass detail breathes; 6 s loop.
 motion/creditline-night-spotlight.png / .mp4  — Night on a stone backdrop: two warm uplights sweep slowly; 4 s loop.
 motion/creditline-night-storm.png / .mp4  — Stormy night: rain at three depths, a double lightning strike and a softer one, neon tracing the brass detail in the product’s light accent, one flicker; 6 s loop.
+motion/creditline-snow.png / .mp4  — Winter dusk: snow falling at three depths with a slight drift, snow lying on the hero’s top faces and on the ground, the brass detail glowing warm; 6 s loop.
 All 1536×1024 (the cornerstone's night size), H.264, yuv420p, 24 fps, no audio, faststart.
 Every loop is seamless: rain and snow move a whole number of screen heights per loop, lights
 and glows run on whole cycles.

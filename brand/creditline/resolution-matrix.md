@@ -35,7 +35,7 @@ Platforms: Chrome extension (plus a bookmarklet, which carries no icon): the fou
 | calm | motion/creditline-calm.png (1536×1024) | motion/creditline-calm.mp4 (1536×1024, H.264, 24 fps, no audio) | DONE |
 | night-spotlight | motion/creditline-night-spotlight.png (1536×1024) | motion/creditline-night-spotlight.mp4 (1536×1024, H.264, 24 fps, no audio) | DONE |
 | night-storm | motion/creditline-night-storm.png (1536×1024) | motion/creditline-night-storm.mp4 (1536×1024, H.264, 24 fps, no audio) | DONE |
-| snow | (not included: snow lands behind the C instead of on it) | n/a | HELD |
+| snow | motion/creditline-snow.png (1536×1024) | motion/creditline-snow.mp4 (1536×1024, H.264, 24 fps, no audio) | DONE |
 
 ## Total exports required: 8
 ## Total exports complete: 8
