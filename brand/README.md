@@ -11,7 +11,8 @@
 | `cheatsheets/` | Cheatsheets | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
 | `citation-capture/` | Sectionmark | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
 | `fallacy-detector/` | Fallacy Detector | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
-| `image-attribution-logger/` | CreditLine | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
+| `creditline/` | CreditLine | Icon (C over a brass line), hero, wordmark, banner, motion, Chrome Web Store art | Brand-kit generator | `notes.txt` |
+| `image-attribution-logger/` | CreditLine (earlier picture-and-tag icon, kept for old links) | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
 | `riffkit/` | Riffkit | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
 | `skillsinator/` | Skillsinator | Icon, hero, wordmark, banner, motion | Brand-kit generator | `notes.txt` |
 | `draftsman/` | Draftsman | Icon, hero, wordmark, banner, motion | Brand-kit generator | `notes.txt` |
@@ -23,10 +24,10 @@ The brand-kit generator is `tools/brand-kit` in oat-tools (`gen.py`, `heroes.py`
 
 **Renames.** Folder names stay as they are so existing links keep working:
 
-- `image-attribution-logger/` is now **CreditLine**.
+- `image-attribution-logger/` is now **CreditLine**. Its current kit, with the new icon, is `creditline/`.
 - `citation-capture/` is now **Sectionmark**.
 
-**Products with no folder here:** Draftsman, Offprint, OAT Stats.
+**Products with no folder here:** Offprint, OAT Stats.
 
 ## How things were made
 
