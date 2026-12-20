@@ -14,6 +14,7 @@
 | `image-attribution-logger/` | CreditLine | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
 | `riffkit/` | Riffkit | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
 | `skillsinator/` | Skillsinator | Icon, hero, wordmark, banner, motion | Brand-kit generator | `notes.txt` |
+| `draftsman/` | Draftsman | Icon, hero, wordmark, banner, motion | Brand-kit generator | `notes.txt` |
 | `reaper-insert-lyrics/` | REAPER Insert Lyrics (**inactive**) | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
 | `reaper-react-bridge/` | REAPER React Bridge (**inactive**) | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
 | `neon-preview/` | All kits (draft) | Old-versus-new neon comparison sheets | `neon-preview/make/` scripts | `README.md` |
