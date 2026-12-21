@@ -145,7 +145,7 @@ def pullquote(text):
         if i == len(lines) - 1:
             d.text((x + tw(l, f) + 2 * S, base), "”", font=g2, fill="#005f73", anchor="ls")
         y += lh
-    d.text((W - 44 * S, H - 8 * S), "owencorpening.substack.com", font=wm, fill="#5a7a8f", anchor="rs")
+    d.text((W - 44 * S, H - 8 * S), "owensappliedthinking.com", font=wm, fill="#5a7a8f", anchor="rs")
     name = f"part03-pullquote-{descriptor(text)}.png"
     im.save(os.path.join(OUT, name))
     return name
