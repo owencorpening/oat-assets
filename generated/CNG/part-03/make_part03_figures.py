@@ -53,13 +53,14 @@ fig.text(0.02, 0.03, "Source: U.S. EPA, GHG Emission Factors Hub (2024), Table 1
 finish(fig, ax, "part03-chart-co2PerEnergy.png")
 
 # ---- Figure 2: US transit buses by fuel (APTA 2023 Fact Book via DOE AFDC, data/10302)
+# 2012, 2021 and 2022 are left out on purpose: APTA published no fuel shares for them, and
+# AFDC fills them in (2012 = average of 2011 and 2013; 2021-2022 = 2020's shares). See sources.md.
 rows = [  # year, diesel, gasoline, natural gas, hybrid, biodiesel, other
  (2007,52068.702,391.494,10178.844,1500.727,0,1109.233),
  (2008,46687.212,332.530,12303.610,2527.228,4389.396,266.024),
  (2009,44669.248,453.824,11864.256,3176.768,4149.248,518.656),
  (2010,43585.262,463.673,12320.454,4636.730,5100.403,132.478),
  (2011,43926.125,553.400,12866.550,6087.400,5464.825,276.700),
- (2012,42778.977,666.776,13546.091,7720.570,5228.932,245.655),
  (2013,40051.257,711.390,11951.352,12733.881,5477.703,213.417),
  (2014,42467.676,650.130,11031.138,11691.804,5030.213,195.039),
  (2015,39139.933,773.449,15391.272,11414.858,5223.390,132.040),
@@ -68,8 +69,6 @@ rows = [  # year, diesel, gasoline, natural gas, hybrid, biodiesel, other
  (2018,29988.574,1076.145,20446.755,14994.287,4591.552,645.687),
  (2019,30374.144,1180.813,21762.566,12859.599,5925.138,563.884),
  (2020,30846.907,1083.615,21816.782,13581.308,4045.496,1011.374),
- (2021,30508.723,1071.735,21577.598,13432.412,4001.144,1000.286),
- (2022,30491.643,1071.135,21565.518,13424.892,3998.904,999.726),
  (2023,34568.179,1033.908,18332.258,13077.154,2552.683,1746.948),
 ]
 years = [r[0] for r in rows]
@@ -81,9 +80,13 @@ with open(os.path.join(OUT, "part03-chart-transitBusFuel.csv"), "w") as f:
         f.write(",".join(str(x) for x in r) + f",{a:.1f},{b:.1f},{c:.1f}\n")
 fig, ax = plt.subplots(figsize=(7, 4.2))
 fig.subplots_adjust(left=0.09, right=0.80, top=0.80, bottom=0.14)
-ax.plot(years, dsl, color=GRANITE, lw=2.2)
-ax.plot(years, ng, color=WATER, lw=3.2)
-ax.plot(years, hyb, color=TEAL, lw=1.8, ls=(0, (4, 2)))
+span = range(years[0], years[-1] + 1)
+gap = lambda ys: [dict(zip(years, ys)).get(y, float("nan")) for y in span]  # NaN breaks the line
+ax.plot(span, gap(dsl), color=GRANITE, lw=2.2)
+ax.plot(span, gap(ng), color=WATER, lw=3.2)
+ax.plot(span, gap(hyb), color=TEAL, lw=1.8, ls=(0, (4, 2)))
+for ys, c, s in ((dsl, GRANITE, 5), (ng, WATER, 7), (hyb, TEAL, 5)):  # 2023 stands alone after the gap
+    ax.plot(years[-1], ys[-1], "o", color=c, ms=s, clip_on=False)
 for ys, lab, c, w in ((dsl, "Diesel", GRANITE, "normal"), (ng, "Natural gas", WATER, "bold"), (hyb, "Hybrid", TEAL, "normal")):
     ax.text(2023.4, ys[-1], f"{lab} {ys[-1]:.0f}%", va="center", color=c, fontsize=12, fontweight=w)
 ax.text(2007, ng[0] - 4.5, f"{ng[0]:.0f}%", color=WATER, fontsize=11, ha="center")
@@ -93,7 +96,7 @@ ax.set_yticks([0, 20, 40, 60, 80], ["0%", "20%", "40%", "60%", "80%"])
 ax.grid(axis="y", color=STONE, lw=0.6); ax.set_axisbelow(True)
 ax.tick_params(length=0)
 fig.text(0.02, 0.93, "Transit buses already run on natural gas", fontsize=17, fontweight="bold", color=INK)
-fig.text(0.02, 0.86, "Share of U.S. transit buses by fuel, 2007–2023", fontsize=12, color=GRANITE)
+fig.text(0.02, 0.86, "Share of U.S. transit buses by fuel, 2007–2023 (gaps: no data for 2012, 2021, 2022)", fontsize=12, color=GRANITE)
 fig.text(0.02, 0.03, "Source: APTA 2023 Public Transportation Fact Book, via U.S. DOE Alternative Fuels Data Center",
          fontsize=9.5, color=GRANITE)
 finish(fig, ax, "part03-chart-transitBusFuel.png")

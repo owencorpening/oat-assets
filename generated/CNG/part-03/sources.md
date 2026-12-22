@@ -29,12 +29,18 @@ image is used.
   Type", https://afdc.energy.gov/data/10302, derived from Tables 21 and 34 in
   Appendix A of APTA's 2023 Public Transportation Fact Book. Read 2026-12-21.
 - Shares: natural gas 15.6% (2007), 30.1% (2020 peak), 25.7% (2023);
-  diesel 79.8% to 48.5%; hybrid 18.3% (2023). The source repeats 2020's
-  percentages for 2021 and 2022 (no data for those years), so 2020-2022
-  show the same shares.
-- Corrected 2026-12-21: the 2018-2021 rows had been copied wrong (2021
-  duplicated 2023, 2020 duplicated 2022); re-read from the AFDC spreadsheet
-  (last updated September 2025).
+  diesel 79.8% to 48.5%; hybrid 18.3% (2023).
+- Left out: 2012, 2021 and 2022. APTA published no fuel shares for those
+  years. AFDC fills them in (2012 is the average of 2011 and 2013; 2021 and
+  2022 reuse 2020's percentages), per the notes in its spreadsheet. The chart
+  shows gaps instead.
+- Which AFDC numbers: the spreadsheet linked from the page ("Transit Buses"
+  and "Calculations" sheets, "Last updated September 2025"). The page's own
+  chart and table, fed by the spreadsheet's hidden "Condensed" sheet, still
+  show different 2018-2021 values. We use the visible sheets because their
+  "Calculations" sheet shows the working: Table 34 percent x Table 21 buses.
+- Corrected 2026-12-21: 2018-2021 switched from the page's values to the
+  spreadsheet's (#43). Corrected 2026-12-22: 2012, 2021 and 2022 removed.
 
 ## Pull quotes (verbatim from the draft)
 
