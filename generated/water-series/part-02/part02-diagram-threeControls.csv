@@ -1,0 +1,7 @@
+group,item
+Chlorination at every village node,A pump doses chlorine to match the real-time flow rate
+Chlorination at every village node,"If the pump fails, the node shuts down: fail-safe, not fail-dirty"
+Septic surge protection,A backflow preventer and a surge tank at each home
+Septic surge protection,"When pressure drops, the tank buys time for a crew to respond"
+Testing at every hub,A pressure transducer and a chlorine residual sensor report around the clock
+Testing at every hub,"A reading out of range texts three people: the hub engineer, the cooperative chair and the regional dispatcher"

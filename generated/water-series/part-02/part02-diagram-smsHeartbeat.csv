@@ -1,0 +1,8 @@
+group,item
+Daily,The chlorine sensor at each node pings the hub
+Daily,Low chlorine residual sends an SMS to the crew chief
+Daily,"No acknowledgement, and the message escalates to the regional dispatcher"
+Weekly,The crew chief walks his nodes and checks pressure at each standpipe
+Weekly,He taps OK in the Kobo app
+Quarterly,The hub engineer visits each depot and swaps the cold spares
+Quarterly,"The gasket audit: counting the o-rings and gaskets, because a missing gasket can kill a pump"
