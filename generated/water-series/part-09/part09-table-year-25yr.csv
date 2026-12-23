@@ -1,0 +1,9 @@
+Year,Phase,Revenue Streams Active,Annual Revenue,Debt Service,Coverage Ratio
+1-2,Phase 1 construction,None (construction only),$0,$0 (capitalized interest),N/A
+3,Phase 1 operational,"Gas, Power, Rail, Comms",$243M,$220M,1.10x (reserve-backed)
+4-5,Phase 2 construction,"Gas, Power, Rail, Comms",$270M,$220M,1.23x (reserve-backed)
+6-10,Phase 2 operational,All five streams,$332-382M,$220M,1.51-1.74x
+11-15,Maturity growth,All five streams,$382-510M,$220M,1.74-2.32x
+16-24,Peak operations,All five streams,$510-820M,$220M,2.32-3.73x
+25,Final payment,All five streams,$510-820M,$162M,3.16-5.08x
+26+,Post-retirement,All five streams,$510-820M,$0,Full national profit
