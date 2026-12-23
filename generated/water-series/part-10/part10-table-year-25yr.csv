@@ -1,0 +1,9 @@
+Year,Phase Status,Revenue,Debt Service,Surplus,Coverage
+1–2,Phase 1 construction,$0,$0 (capitalized interest),—,N/A
+3,Phase 1 operational,$243M,$220M,$23M,1.10x (reserve-backed)
+4–5,Phase 2 construction,$270M,$220M,$50M,1.23x (reserve-backed)
+6–10,Phase 2 operational,$332–382M,$220M,$112–162M,1.51–1.74x
+11–15,Mature operations,$382–510M,$220M,$162–290M,1.74–2.32x
+16–24,Debt retirement,$510–820M,$220M,$290–600M,2.32–3.73x
+25,Final payment,$510–820M,$162M,$348–658M,3.16–5.08x
+26+,Full national ownership,$510–820M,$0,$510–820M,Full national profit
