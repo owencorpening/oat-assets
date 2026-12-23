@@ -1,0 +1,5 @@
+Metric,Gasoline (CA),Home CNG (CA),Difference,Source
+"Fuel cost per gallon-equivalent, 2025",$4.53,$2.60 (U.S. average $1.90),−$1.93 (−43%),"EIA California gasoline, all grades: average of 12 monthly prices; EIA 2025 residential gas ($21.07 California, $15.23 U.S. per thousand cubic feet) x 123.57 cubic feet per gallon-equivalent (DOE). Before compressor electricity."
+Conversion plus home unit,—,"$9,000–$14,000 (one-time)",—,"RFF DP 13-28 (2013): conversion $5,000-$10,000; home fueling system about $4,000 plus installation"
+Breakeven,—,"~82,000–182,000 mi",≈7–15 yrs at 12k mi/yr,"Calculated at 25 mpg from the two rows above, at 2025 prices and at January-September 2026 prices ($5.39 gasoline; $2.66 home CNG)"
+Smog-producing pollutants,—,—,−60% to −90%,"Argonne ANL/ESD/10-4 (2010), Section 3: light-duty vehicles, general range"
