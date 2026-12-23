@@ -1,0 +1,8 @@
+chain,step
+Pipeline damaged by artillery,Detection: SCADA alarm or satellite imagery
+Pipeline damaged by artillery,Assessment: remote damage evaluation
+Pipeline damaged by artillery,Deployment: nearest IWEC team en route
+Pipeline damaged by artillery,"Coordination: notify all parties, safe passage guaranteed"
+Pipeline damaged by artillery,"Repair: on-site, work begins"
+Pipeline damaged by artillery,Restoration: system back online
+Pipeline damaged by artillery,"Documentation: public report with photos, costs"
