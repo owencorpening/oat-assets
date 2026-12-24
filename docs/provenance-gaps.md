@@ -2,14 +2,14 @@
 
 Checked 2026-12-24 with oat-tools' `tools/assets/validate-provenance.js`.
 Before: 235 of 297 image folders lacked a provenance file
-([provenance-before.json](provenance-before.json)). Now: 7.
+([provenance-before.json](provenance-before.json)). Now: 6.
 
 A `url.txt`, `license.txt` or `photographer.txt` was written only when it could
 cover every picture in the folder. What is known about the rest is below.
 
 ## Look at these first: live articles
 
-1. **CNG Manifesto, Figure 1 (downtown Fresno).** Credited "Chewbacca2101, CC BY-SA 4.0". Wikimedia Commons [deleted the photo on 2026-08-10](https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Downtown_Fresno_Skyline_With_Mountains.jpg_and_derivatives) as a copyright violation: a professional photographer said it was their non-free photo. There is no license to use it. Also in the CNG Manifesto carousel. Replace it.
+1. **CNG Manifesto, Figure 1 (downtown Fresno): replaced 2026-12-24.** Wikimedia Commons [deleted the old photo on 2026-08-10](https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Downtown_Fresno_Skyline_With_Mountains.jpg_and_derivatives) as a copyright violation. The new one is [StJohnsRiverVisalia](https://www.flickr.com/photos/24647609@N05/2609203405) by Ramon Lomeli, CC BY 2.0 (checked on Flickr), in `CNG/manifesto/stJohnsRiverVisalia`. Both copies of the old photo are deleted here. Still showing it: the post on Substack, which hosts its own copy, and this repo's git history.
 2. **The bridge photo in the article header: replaced 2026-12-24.** The old one was Randall Metting's, used without permission. The new one is [360 Bridge Sunset, Austin TX](https://commons.wikimedia.org/wiki/File:360_Bridge_Sunset,_Austin_TX.jpg) by sbmeaper1, CC0 (checked on Commons and on the Flickr original). File names are unchanged, because published articles link to them. Still showing the old photo: the posts on Substack, which hosts its own copy, and this repo's git history.
 3. **Aquifer Restoration Manifesto, cover and figure.** The caption says "Nile Bend, Egypt, October 2000 ... Jesse Allen; Landsat-7". The picture is NASA's [Egypt, 5 February 2003](https://commons.wikimedia.org/wiki/File:Egypt_-_2003_-_MODIS.jpg), by Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC. It is public domain, so only the caption, alt text and carousel are wrong.
 4. **Water Part VIII, Figure 1 and cover.** Credited "Image: NuScale Power", with no license or permission recorded. It is a company picture, so ask NuScale or find its press terms.
@@ -18,13 +18,6 @@ cover every picture in the folder. What is known about the rest is below.
 ## Folders that still fail the check
 
 ### With a picture in a live article
-
-#### `generated/water-series/manifesto`
-
-- **Missing:** license.txt, photographer.txt
-- **Known:** `nileBendNasa.jpg` is public domain, by Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC (pixels compared with the Commons copy). `Downtown_Fresno_with_mountains_.jpg` is the deleted Fresno photo, byte for byte the one in `CNG/manifesto/downtownFresnoSierraNevada`.
-- **Looked:** NASA Earth Observatory, Visible Earth, Wikimedia Commons and its deletion log.
-- **Would settle it:** deleting the unused Fresno copy here, once the article has another photo.
 
 #### `generated/water-series/common`
 
@@ -81,7 +74,6 @@ None.
 
 Used in live articles or their carousels:
 
-- `CNG/manifesto/downtownFresnoSierraNevada`: item 1 above. Its license and photographer files said CC BY-SA 4.0 and Chewbacca2101; they now say what Commons found.
 - `water-series/part-08/infrastructureCorridor`: license "Unknown" (item 4). `photographer.txt` now has the article's credit.
 - `water-series/common/AridRegion`: filled today from Part I's own caption. It is a Google Maps screenshot, not an openly licensed map.
 - `water-series/part-04/yarmoukIrrigation2012vs2015`: the composite's own page and license aren't recorded.
