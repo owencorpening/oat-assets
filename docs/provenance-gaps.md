@@ -2,7 +2,7 @@
 
 Checked 2026-12-24 with oat-tools' `tools/assets/validate-provenance.js`.
 Before: 235 of 297 image folders lacked a provenance file
-([provenance-before.json](provenance-before.json)). Now: 8.
+([provenance-before.json](provenance-before.json)). Now: 7.
 
 A `url.txt`, `license.txt` or `photographer.txt` was written only when it could
 cover every picture in the folder. What is known about the rest is below.
@@ -10,7 +10,7 @@ cover every picture in the folder. What is known about the rest is below.
 ## Look at these first: live articles
 
 1. **CNG Manifesto, Figure 1 (downtown Fresno).** Credited "Chewbacca2101, CC BY-SA 4.0". Wikimedia Commons [deleted the photo on 2026-08-10](https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Downtown_Fresno_Skyline_With_Mountains.jpg_and_derivatives) as a copyright violation: a professional photographer said it was their non-free photo. There is no license to use it. Also in the CNG Manifesto carousel. Replace it.
-2. **The bridge photo in the article header.** It is Randall Metting's, from [their 2012 post](https://randallmetting.com/2012/07/11/bridge-over-excellent-water/) (`cimg0773.jpg`), with the tagline added. 13 published articles have it in their source. No permission is recorded here, and the page states no license. Say if you have permission; if not, ask or replace it.
+2. **The bridge photo in the article header: replaced 2026-12-24.** The old one was Randall Metting's, used without permission. The new one is [360 Bridge Sunset, Austin TX](https://commons.wikimedia.org/wiki/File:360_Bridge_Sunset,_Austin_TX.jpg) by sbmeaper1, CC0 (checked on Commons and on the Flickr original). File names are unchanged, because published articles link to them. Still showing the old photo: the posts on Substack, which hosts its own copy, and this repo's git history.
 3. **Aquifer Restoration Manifesto, cover and figure.** The caption says "Nile Bend, Egypt, October 2000 ... Jesse Allen; Landsat-7". The picture is NASA's [Egypt, 5 February 2003](https://commons.wikimedia.org/wiki/File:Egypt_-_2003_-_MODIS.jpg), by Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC. It is public domain, so only the caption, alt text and carousel are wrong.
 4. **Water Part VIII, Figure 1 and cover.** Credited "Image: NuScale Power", with no license or permission recorded. It is a company picture, so ask NuScale or find its press terms.
 5. **Water Part IV, Figure 2 (Tigris-Euphrates).** The caption's source is a Britannica page. No permission is recorded.
@@ -49,15 +49,6 @@ cover every picture in the folder. What is known about the rest is below.
 - **Looked:** web search for the title.
 - **Would settle it:** the page it was downloaded from, or deleting it.
 
-#### `.`
-
-The four pictures in the repo's top folder.
-
-- **Missing:** license.txt
-- **Known:** `gwetcCorridorScorecard.png` (live, Part X) and `gwetcRevenueRamp.png` are our own work. `pennybacker-linkedin-banner.jpg` and `pennybacker-x-banner.jpg` are Randall Metting's bridge photo.
-- **Looked:** Metting's page. The full-size copy in `brand/Pennybacker` has the same size as their original, and its camera data.
-- **Would settle it:** Metting's permission.
-
 ### Used only by drafts
 
 None.
@@ -91,7 +82,6 @@ None.
 Used in live articles or their carousels:
 
 - `CNG/manifesto/downtownFresnoSierraNevada`: item 1 above. Its license and photographer files said CC BY-SA 4.0 and Chewbacca2101; they now say what Commons found.
-- `brand/Pennybacker`: all three files are empty. The photo is Metting's (item 2).
 - `water-series/part-08/infrastructureCorridor`: license "Unknown" (item 4). `photographer.txt` now has the article's credit.
 - `water-series/common/AridRegion`: filled today from Part I's own caption. It is a Google Maps screenshot, not an openly licensed map.
 - `water-series/part-04/yarmoukIrrigation2012vs2015`: the composite's own page and license aren't recorded.
@@ -101,8 +91,6 @@ Used in live articles or their carousels:
 
 Not in a live article:
 
-- `brand/AppliedThinkingBanner`: says "original" and "yours", but `url.txt` is Metting's page and the photo is on it.
-- `template`: Metting's photo, empty license.
 - `water-series/part-09/an-aerial-view-of-a-highway-intersection-with-multiple-lanes-photo-city-image-on-unsplash`: says "CC0 Equivalent", but its page is under the paid Unsplash+ License. Don't use it without a subscription.
 - The other four `water-series/part-09` stock photos marked "CC0 Equivalent" are Unsplash or Pexels photos. Those sites have their own licenses, which aren't CC0. Part IX also credits two of them as CC0.
 - `water-series/common/NuclearReactor`: "unknown".
