@@ -207,6 +207,10 @@ if __name__ == "__main__":
             "Pressure, not treatment alone, decides what reaches the tap")
     columns("part-02/part02-diagram-wastewaterBridge.csv", "The wastewater bridge",
             "What each watershed hub does with its wastewater", colors=(GRANITE, WATER, TEAL))
+    table("part-02/part02-diagram-retentionModel.csv", "Ownable, not just operable",
+          "Four parts of the article's plan to keep trained operators in the village",
+          ["Part", "How it works", "Where it leads"], [0.24, 0.38, 0.38],
+          note="Diagram of the article's proposal, not measured data")
     chains("part-02/part02-diagram-basraFailureChain.csv", "Maintenance is the system",
            "The Basra plant: one missing part, step by step", last_highlight=True,
            note="Diagram of the article's account")
