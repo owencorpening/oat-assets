@@ -1,0 +1,1 @@
+Owen Corpening original — Cheatsheets brand kit, made with the OAT brand-kit generator (tools/brand-kit in oat-tools). See brand/cheatsheets/notes.txt.

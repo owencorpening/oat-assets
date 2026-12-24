@@ -1,0 +1,1 @@
+Owen Corpening original — charts and diagrams drawn by generated/water-series/make_parts_02_04_figures.py (see sources.md in this folder). First added 2026-12-22 in commit f2c54b9.

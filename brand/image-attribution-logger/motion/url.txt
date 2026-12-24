@@ -1,0 +1,1 @@
+Owen Corpening original — CreditLine (as Image Attribution Logger) brand kit, made with the OAT brand-kit generator (tools/brand-kit in oat-tools). See brand/image-attribution-logger/notes.txt.

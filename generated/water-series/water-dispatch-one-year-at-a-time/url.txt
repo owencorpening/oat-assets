@@ -1,0 +1,1 @@
+Owen Corpening original — charts and diagrams drawn by make_flaming_gorge_chart.py in this folder (data and sources: sources.md); pull quote cards rendered from the article's own text. First added 2026-12-22 in commit e19a1fd.

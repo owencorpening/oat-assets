@@ -1,0 +1,1 @@
+Owen Corpening original — Skillsinator brand kit, made with the OAT brand-kit generator (tools/brand-kit in oat-tools). See brand/skillsinator/notes.txt.

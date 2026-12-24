@@ -1,0 +1,1 @@
+Owen Corpening original — charts and diagrams drawn by generated/water-series/make_parts_02_04_figures.py (see sources.md in this folder); pull quote cards rendered from the article's own text. First added 2026-12-06 in commit f7e4142.

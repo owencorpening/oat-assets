@@ -1,0 +1,2 @@
+part08-diagram-bespokeVsStandardized.png: Owen Corpening
+part8-linkedin-promo.jpeg: background picture by NuScale Power (as credited in Water Part VIII); text by Owen Corpening

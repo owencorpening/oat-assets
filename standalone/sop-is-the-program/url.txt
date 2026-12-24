@@ -1,0 +1,1 @@
+Owen Corpening original — diagrams made for "The SOP Is the Program"; each PNG is drawn from the SVG beside it. First added 2026-06-09 in commit c084503.

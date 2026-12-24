@@ -1,0 +1,2 @@
+Owen Corpening original — old-versus-new sheets of the OAT brand kits, drawn by make/preview.py in this folder (see README.md).
+oat-cornerstone.png shows the cornerstone pictures, which were generated with ChatGPT (GPT-4o image generation).
