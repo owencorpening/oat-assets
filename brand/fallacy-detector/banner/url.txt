@@ -1,0 +1,1 @@
+Owen Corpening original — Fallacy Detector brand kit, made with the OAT brand-kit generator (tools/brand-kit in oat-tools). See brand/fallacy-detector/notes.txt.

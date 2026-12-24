@@ -1,0 +1,2 @@
+Owen Corpening original — part07-diagram-surgeSequence.png: drawn by generated/image-gaps/make_image_gap_figures.py (see generated/image-gaps/sources.md).
+part7-diagram.png: N/A, generated with ChatGPT (the file's own C2PA record names GPT-4o).

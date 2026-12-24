@@ -1,0 +1,1 @@
+Owen Corpening original — table images of the CNG Manifesto's data; the 2026-12 versions are drawn from part109-table-metric-2026-12.csv in this folder, which lists the sources. First added 2026-05-24 in commit fece48f.

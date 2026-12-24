@@ -1,0 +1,1 @@
+Owen Corpening original — Sectionmark (formerly Citation Capture) brand kit, made with the OAT brand-kit generator (tools/brand-kit in oat-tools). See brand/citation-capture/notes.txt.

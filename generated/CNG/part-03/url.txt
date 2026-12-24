@@ -1,0 +1,1 @@
+Owen Corpening original — charts and diagrams drawn by make_part03_figures.py in this folder (data and sources: sources.md); pull quote cards rendered from the article's own text. First added 2026-12-21 in commit ae8d00a.

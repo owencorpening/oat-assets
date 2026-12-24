@@ -1,0 +1,1 @@
+Owen Corpening original — pull quote cards rendered from the article's own text. First added 2026-12-06 in commit a6f7a1f.

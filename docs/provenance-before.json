@@ -1,0 +1,3497 @@
+{
+ "measured": "2026-12-24",
+ "checkedAssetFolders": 297,
+ "failingAssetFolders": 235,
+ "failures": [
+  {
+   "folder": ".",
+   "imageFiles": [
+    "gwetcCorridorScorecard.png",
+    "gwetcRevenueRamp.png",
+    "pennybacker-linkedin-banner.jpg",
+    "pennybacker-x-banner.jpg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "CNG/manifesto/blockquotes",
+   "imageFiles": [
+    "blockquote-01.png",
+    "blockquote-02.png",
+    "blockquote-03.png",
+    "blockquote-04.png",
+    "blockquote-05.png",
+    "blockquote-06.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets",
+   "imageFiles": [
+    "cheatsheets-brand-sheet.png",
+    "cheatsheets-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/banner",
+   "imageFiles": [
+    "cheatsheets-readme-1280x320-dark.png",
+    "cheatsheets-readme-1280x320-dark.svg",
+    "cheatsheets-readme-1280x320.png",
+    "cheatsheets-readme-1280x320.svg",
+    "cheatsheets-social-1280x640.png",
+    "cheatsheets-social-1280x640.svg",
+    "cheatsheets-social-hero-1280x640.png",
+    "cheatsheets-social-hero-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png",
+    "vscode-marketplace-icon-128.png",
+    "vscode-view-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg",
+    "icon.svg",
+    "vscode-view-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/icon",
+   "imageFiles": [
+    "cheatsheets-icon-128.png",
+    "cheatsheets-icon-16.png",
+    "cheatsheets-icon-32.png",
+    "cheatsheets-icon-48.png",
+    "cheatsheets-icon-512.png",
+    "cheatsheets-icon-dark-128.png",
+    "cheatsheets-icon-dark-16.png",
+    "cheatsheets-icon-dark-32.png",
+    "cheatsheets-icon-dark-48.png",
+    "cheatsheets-icon-dark-512.png",
+    "cheatsheets-icon-dark.svg",
+    "cheatsheets-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/icon-hero",
+   "imageFiles": [
+    "cheatsheets-icon-large-256.png",
+    "cheatsheets-icon-large-512.png",
+    "cheatsheets-icon-large-dark-256.png",
+    "cheatsheets-icon-large-dark-512.png",
+    "cheatsheets-icon-large-dark.svg",
+    "cheatsheets-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/master",
+   "imageFiles": [
+    "cheatsheets-hero-1024.png",
+    "cheatsheets-hero-512.png",
+    "cheatsheets-hero-dark-1024.png",
+    "cheatsheets-hero-dark-512.png",
+    "cheatsheets-hero-dark.svg",
+    "cheatsheets-hero.svg",
+    "cheatsheets-icon-dark.svg",
+    "cheatsheets-icon.svg",
+    "cheatsheets-wordmark-dark.svg",
+    "cheatsheets-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/motion",
+   "imageFiles": [
+    "cheatsheets-calm.png",
+    "cheatsheets-night-spotlight.png",
+    "cheatsheets-night-storm.png",
+    "cheatsheets-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/neon/banner",
+   "imageFiles": [
+    "cheatsheets-readme-1280x320-dark.png",
+    "cheatsheets-readme-1280x320.png",
+    "cheatsheets-social-1280x640.png",
+    "cheatsheets-social-hero-1280x640.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/neon/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png",
+    "vscode-marketplace-icon-128.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/neon/icon",
+   "imageFiles": [
+    "cheatsheets-icon-128.png",
+    "cheatsheets-icon-16.png",
+    "cheatsheets-icon-32.png",
+    "cheatsheets-icon-48.png",
+    "cheatsheets-icon-512.png",
+    "cheatsheets-icon-dark-128.png",
+    "cheatsheets-icon-dark-16.png",
+    "cheatsheets-icon-dark-32.png",
+    "cheatsheets-icon-dark-48.png",
+    "cheatsheets-icon-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/neon/icon-hero",
+   "imageFiles": [
+    "cheatsheets-icon-large-256.png",
+    "cheatsheets-icon-large-512.png",
+    "cheatsheets-icon-large-dark-256.png",
+    "cheatsheets-icon-large-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/neon/master",
+   "imageFiles": [
+    "cheatsheets-hero-1024.png",
+    "cheatsheets-hero-512.png",
+    "cheatsheets-hero-dark-1024.png",
+    "cheatsheets-hero-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/neon/wordmark",
+   "imageFiles": [
+    "cheatsheets-wordmark-dark@2x.png",
+    "cheatsheets-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/cheatsheets/wordmark",
+   "imageFiles": [
+    "cheatsheets-wordmark-dark.svg",
+    "cheatsheets-wordmark-dark@2x.png",
+    "cheatsheets-wordmark.svg",
+    "cheatsheets-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture",
+   "imageFiles": [
+    "citation-capture-brand-sheet.png",
+    "citation-capture-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/banner",
+   "imageFiles": [
+    "citation-capture-readme-1280x320-dark.png",
+    "citation-capture-readme-1280x320-dark.svg",
+    "citation-capture-readme-1280x320.png",
+    "citation-capture-readme-1280x320.svg",
+    "citation-capture-social-1280x640.png",
+    "citation-capture-social-1280x640.svg",
+    "citation-capture-social-hero-1280x640.png",
+    "citation-capture-social-hero-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/icon",
+   "imageFiles": [
+    "citation-capture-icon-128.png",
+    "citation-capture-icon-16.png",
+    "citation-capture-icon-32.png",
+    "citation-capture-icon-48.png",
+    "citation-capture-icon-512.png",
+    "citation-capture-icon-dark-128.png",
+    "citation-capture-icon-dark-16.png",
+    "citation-capture-icon-dark-32.png",
+    "citation-capture-icon-dark-48.png",
+    "citation-capture-icon-dark-512.png",
+    "citation-capture-icon-dark.svg",
+    "citation-capture-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/icon-hero",
+   "imageFiles": [
+    "citation-capture-icon-large-256.png",
+    "citation-capture-icon-large-512.png",
+    "citation-capture-icon-large-dark-256.png",
+    "citation-capture-icon-large-dark-512.png",
+    "citation-capture-icon-large-dark.svg",
+    "citation-capture-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/master",
+   "imageFiles": [
+    "citation-capture-hero-1024.png",
+    "citation-capture-hero-512.png",
+    "citation-capture-hero-dark-1024.png",
+    "citation-capture-hero-dark-512.png",
+    "citation-capture-hero-dark.svg",
+    "citation-capture-hero.svg",
+    "citation-capture-icon-dark.svg",
+    "citation-capture-icon.svg",
+    "citation-capture-wordmark-dark.svg",
+    "citation-capture-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/motion",
+   "imageFiles": [
+    "citation-capture-calm.png",
+    "citation-capture-night-spotlight.png",
+    "citation-capture-night-storm.png",
+    "citation-capture-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/neon/banner",
+   "imageFiles": [
+    "citation-capture-readme-1280x320-dark.png",
+    "citation-capture-readme-1280x320.png",
+    "citation-capture-social-1280x640.png",
+    "citation-capture-social-hero-1280x640.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/neon/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/neon/icon",
+   "imageFiles": [
+    "citation-capture-icon-128.png",
+    "citation-capture-icon-16.png",
+    "citation-capture-icon-32.png",
+    "citation-capture-icon-48.png",
+    "citation-capture-icon-512.png",
+    "citation-capture-icon-dark-128.png",
+    "citation-capture-icon-dark-16.png",
+    "citation-capture-icon-dark-32.png",
+    "citation-capture-icon-dark-48.png",
+    "citation-capture-icon-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/neon/icon-hero",
+   "imageFiles": [
+    "citation-capture-icon-large-256.png",
+    "citation-capture-icon-large-512.png",
+    "citation-capture-icon-large-dark-256.png",
+    "citation-capture-icon-large-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/neon/master",
+   "imageFiles": [
+    "citation-capture-hero-1024.png",
+    "citation-capture-hero-512.png",
+    "citation-capture-hero-dark-1024.png",
+    "citation-capture-hero-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/neon/wordmark",
+   "imageFiles": [
+    "citation-capture-wordmark-dark@2x.png",
+    "citation-capture-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/citation-capture/wordmark",
+   "imageFiles": [
+    "citation-capture-wordmark-dark.svg",
+    "citation-capture-wordmark-dark@2x.png",
+    "citation-capture-wordmark.svg",
+    "citation-capture-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline",
+   "imageFiles": [
+    "creditline-brand-sheet.png",
+    "creditline-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/banner",
+   "imageFiles": [
+    "creditline-readme-1280x320-dark.png",
+    "creditline-readme-1280x320-dark.svg",
+    "creditline-readme-1280x320.png",
+    "creditline-readme-1280x320.svg",
+    "creditline-readme-hero-1280x320-dark.png",
+    "creditline-readme-hero-1280x320-dark.svg",
+    "creditline-readme-hero-1280x320.png",
+    "creditline-readme-hero-1280x320.svg",
+    "creditline-social-1280x640.png",
+    "creditline-social-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/chrome-web-store",
+   "imageFiles": [
+    "creditline-marquee-1400x560.png",
+    "creditline-promo-small-440x280.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/chrome-web-store/extension-icons",
+   "imageFiles": [
+    "icon128.png",
+    "icon128.svg",
+    "icon16.png",
+    "icon32.png",
+    "icon48.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/exports",
+   "imageFiles": [
+    "chrome-extension-icon128.png",
+    "chrome-extension-icon16.png",
+    "chrome-extension-icon32.png",
+    "chrome-extension-icon48.png",
+    "cws-marquee-1400x560.png",
+    "cws-promo-small-440x280.png",
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg",
+    "cws-marquee-1400x560.svg",
+    "cws-promo-small-440x280.svg",
+    "icon-cws128.svg",
+    "icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/icon",
+   "imageFiles": [
+    "creditline-icon-128.png",
+    "creditline-icon-16.png",
+    "creditline-icon-32.png",
+    "creditline-icon-48.png",
+    "creditline-icon-512.png",
+    "creditline-icon-dark-128.png",
+    "creditline-icon-dark-16.png",
+    "creditline-icon-dark-32.png",
+    "creditline-icon-dark-48.png",
+    "creditline-icon-dark-512.png",
+    "creditline-icon-dark.svg",
+    "creditline-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/icon-hero",
+   "imageFiles": [
+    "creditline-icon-large-256.png",
+    "creditline-icon-large-512.png",
+    "creditline-icon-large-dark-256.png",
+    "creditline-icon-large-dark-512.png",
+    "creditline-icon-large-dark.svg",
+    "creditline-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/master",
+   "imageFiles": [
+    "creditline-hero-1024.png",
+    "creditline-hero-512.png",
+    "creditline-hero-dark-1024.png",
+    "creditline-hero-dark-512.png",
+    "creditline-hero-dark.svg",
+    "creditline-hero.svg",
+    "creditline-icon-dark.svg",
+    "creditline-icon.svg",
+    "creditline-wordmark-dark.svg",
+    "creditline-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/motion",
+   "imageFiles": [
+    "creditline-calm.png",
+    "creditline-night-spotlight.png",
+    "creditline-night-storm.png",
+    "creditline-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/creditline/wordmark",
+   "imageFiles": [
+    "creditline-wordmark-dark.svg",
+    "creditline-wordmark-dark@2x.png",
+    "creditline-wordmark.svg",
+    "creditline-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/draftsman",
+   "imageFiles": [
+    "draftsman-brand-sheet.png",
+    "draftsman-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/draftsman/banner",
+   "imageFiles": [
+    "draftsman-readme-1280x320-dark.png",
+    "draftsman-readme-1280x320-dark.svg",
+    "draftsman-readme-1280x320.png",
+    "draftsman-readme-1280x320.svg",
+    "draftsman-readme-hero-1280x320-dark.png",
+    "draftsman-readme-hero-1280x320-dark.svg",
+    "draftsman-readme-hero-1280x320.png",
+    "draftsman-readme-hero-1280x320.svg",
+    "draftsman-social-1280x640.png",
+    "draftsman-social-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/draftsman/exports",
+   "imageFiles": [
+    "apple-touch-icon-180.png",
+    "avatar-400.png",
+    "favicon-32.png",
+    "favicon.svg",
+    "github-social-1280x640.png",
+    "google-oauth-logo-120.png",
+    "og-image-1200x630.png",
+    "vscode-marketplace-icon-128.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/draftsman/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg",
+    "favicon.svg",
+    "icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/draftsman/icon",
+   "imageFiles": [
+    "draftsman-icon-128.png",
+    "draftsman-icon-16.png",
+    "draftsman-icon-32.png",
+    "draftsman-icon-48.png",
+    "draftsman-icon-512.png",
+    "draftsman-icon-dark-128.png",
+    "draftsman-icon-dark-16.png",
+    "draftsman-icon-dark-32.png",
+    "draftsman-icon-dark-48.png",
+    "draftsman-icon-dark-512.png",
+    "draftsman-icon-dark.svg",
+    "draftsman-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/draftsman/icon-hero",
+   "imageFiles": [
+    "draftsman-icon-large-256.png",
+    "draftsman-icon-large-512.png",
+    "draftsman-icon-large-dark-256.png",
+    "draftsman-icon-large-dark-512.png",
+    "draftsman-icon-large-dark.svg",
+    "draftsman-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/draftsman/master",
+   "imageFiles": [
+    "draftsman-hero-1024.png",
+    "draftsman-hero-512.png",
+    "draftsman-hero-dark-1024.png",
+    "draftsman-hero-dark-512.png",
+    "draftsman-hero-dark.svg",
+    "draftsman-hero.svg",
+    "draftsman-icon-dark.svg",
+    "draftsman-icon.svg",
+    "draftsman-wordmark-dark.svg",
+    "draftsman-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/draftsman/motion",
+   "imageFiles": [
+    "draftsman-calm.png",
+    "draftsman-night-spotlight.png",
+    "draftsman-night-storm.png",
+    "draftsman-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/draftsman/wordmark",
+   "imageFiles": [
+    "draftsman-wordmark-dark.svg",
+    "draftsman-wordmark-dark@2x.png",
+    "draftsman-wordmark.svg",
+    "draftsman-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector",
+   "imageFiles": [
+    "fallacy-detector-brand-sheet.png",
+    "fallacy-detector-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/banner",
+   "imageFiles": [
+    "fallacy-detector-readme-1280x320-dark.png",
+    "fallacy-detector-readme-1280x320-dark.svg",
+    "fallacy-detector-readme-1280x320.png",
+    "fallacy-detector-readme-1280x320.svg",
+    "fallacy-detector-social-1280x640.png",
+    "fallacy-detector-social-1280x640.svg",
+    "fallacy-detector-social-hero-1280x640.png",
+    "fallacy-detector-social-hero-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png",
+    "og-image-site-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg",
+    "card-site-1200x630.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/icon",
+   "imageFiles": [
+    "fallacy-detector-icon-128.png",
+    "fallacy-detector-icon-16.png",
+    "fallacy-detector-icon-32.png",
+    "fallacy-detector-icon-48.png",
+    "fallacy-detector-icon-512.png",
+    "fallacy-detector-icon-dark-128.png",
+    "fallacy-detector-icon-dark-16.png",
+    "fallacy-detector-icon-dark-32.png",
+    "fallacy-detector-icon-dark-48.png",
+    "fallacy-detector-icon-dark-512.png",
+    "fallacy-detector-icon-dark.svg",
+    "fallacy-detector-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/icon-hero",
+   "imageFiles": [
+    "fallacy-detector-icon-large-256.png",
+    "fallacy-detector-icon-large-512.png",
+    "fallacy-detector-icon-large-dark-256.png",
+    "fallacy-detector-icon-large-dark-512.png",
+    "fallacy-detector-icon-large-dark.svg",
+    "fallacy-detector-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/master",
+   "imageFiles": [
+    "fallacy-detector-hero-1024.png",
+    "fallacy-detector-hero-512.png",
+    "fallacy-detector-hero-dark-1024.png",
+    "fallacy-detector-hero-dark-512.png",
+    "fallacy-detector-hero-dark.svg",
+    "fallacy-detector-hero.svg",
+    "fallacy-detector-icon-dark.svg",
+    "fallacy-detector-icon.svg",
+    "fallacy-detector-wordmark-dark.svg",
+    "fallacy-detector-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/motion",
+   "imageFiles": [
+    "fallacy-detector-calm.png",
+    "fallacy-detector-night-spotlight.png",
+    "fallacy-detector-night-storm.png",
+    "fallacy-detector-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/neon/banner",
+   "imageFiles": [
+    "fallacy-detector-readme-1280x320-dark.png",
+    "fallacy-detector-readme-1280x320.png",
+    "fallacy-detector-social-1280x640.png",
+    "fallacy-detector-social-hero-1280x640.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/neon/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/neon/icon",
+   "imageFiles": [
+    "fallacy-detector-icon-128.png",
+    "fallacy-detector-icon-16.png",
+    "fallacy-detector-icon-32.png",
+    "fallacy-detector-icon-48.png",
+    "fallacy-detector-icon-512.png",
+    "fallacy-detector-icon-dark-128.png",
+    "fallacy-detector-icon-dark-16.png",
+    "fallacy-detector-icon-dark-32.png",
+    "fallacy-detector-icon-dark-48.png",
+    "fallacy-detector-icon-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/neon/icon-hero",
+   "imageFiles": [
+    "fallacy-detector-icon-large-256.png",
+    "fallacy-detector-icon-large-512.png",
+    "fallacy-detector-icon-large-dark-256.png",
+    "fallacy-detector-icon-large-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/neon/master",
+   "imageFiles": [
+    "fallacy-detector-hero-1024.png",
+    "fallacy-detector-hero-512.png",
+    "fallacy-detector-hero-dark-1024.png",
+    "fallacy-detector-hero-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/neon/wordmark",
+   "imageFiles": [
+    "fallacy-detector-wordmark-dark@2x.png",
+    "fallacy-detector-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/fallacy-detector/wordmark",
+   "imageFiles": [
+    "fallacy-detector-wordmark-dark.svg",
+    "fallacy-detector-wordmark-dark@2x.png",
+    "fallacy-detector-wordmark.svg",
+    "fallacy-detector-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger",
+   "imageFiles": [
+    "image-attribution-logger-brand-sheet.png",
+    "image-attribution-logger-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/banner",
+   "imageFiles": [
+    "image-attribution-logger-readme-1280x320-dark.png",
+    "image-attribution-logger-readme-1280x320-dark.svg",
+    "image-attribution-logger-readme-1280x320.png",
+    "image-attribution-logger-readme-1280x320.svg",
+    "image-attribution-logger-social-1280x640.png",
+    "image-attribution-logger-social-1280x640.svg",
+    "image-attribution-logger-social-hero-1280x640.png",
+    "image-attribution-logger-social-hero-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/icon",
+   "imageFiles": [
+    "image-attribution-logger-icon-128.png",
+    "image-attribution-logger-icon-16.png",
+    "image-attribution-logger-icon-32.png",
+    "image-attribution-logger-icon-48.png",
+    "image-attribution-logger-icon-512.png",
+    "image-attribution-logger-icon-dark-128.png",
+    "image-attribution-logger-icon-dark-16.png",
+    "image-attribution-logger-icon-dark-32.png",
+    "image-attribution-logger-icon-dark-48.png",
+    "image-attribution-logger-icon-dark-512.png",
+    "image-attribution-logger-icon-dark.svg",
+    "image-attribution-logger-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/icon-hero",
+   "imageFiles": [
+    "image-attribution-logger-icon-large-256.png",
+    "image-attribution-logger-icon-large-512.png",
+    "image-attribution-logger-icon-large-dark-256.png",
+    "image-attribution-logger-icon-large-dark-512.png",
+    "image-attribution-logger-icon-large-dark.svg",
+    "image-attribution-logger-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/master",
+   "imageFiles": [
+    "image-attribution-logger-hero-1024.png",
+    "image-attribution-logger-hero-512.png",
+    "image-attribution-logger-hero-dark-1024.png",
+    "image-attribution-logger-hero-dark-512.png",
+    "image-attribution-logger-hero-dark.svg",
+    "image-attribution-logger-hero.svg",
+    "image-attribution-logger-icon-dark.svg",
+    "image-attribution-logger-icon.svg",
+    "image-attribution-logger-wordmark-dark.svg",
+    "image-attribution-logger-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/motion",
+   "imageFiles": [
+    "image-attribution-logger-calm.png",
+    "image-attribution-logger-night-spotlight.png",
+    "image-attribution-logger-night-storm.png",
+    "image-attribution-logger-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/neon/banner",
+   "imageFiles": [
+    "image-attribution-logger-readme-1280x320-dark.png",
+    "image-attribution-logger-readme-1280x320.png",
+    "image-attribution-logger-social-1280x640.png",
+    "image-attribution-logger-social-hero-1280x640.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/neon/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/neon/icon",
+   "imageFiles": [
+    "image-attribution-logger-icon-128.png",
+    "image-attribution-logger-icon-16.png",
+    "image-attribution-logger-icon-32.png",
+    "image-attribution-logger-icon-48.png",
+    "image-attribution-logger-icon-512.png",
+    "image-attribution-logger-icon-dark-128.png",
+    "image-attribution-logger-icon-dark-16.png",
+    "image-attribution-logger-icon-dark-32.png",
+    "image-attribution-logger-icon-dark-48.png",
+    "image-attribution-logger-icon-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/neon/icon-hero",
+   "imageFiles": [
+    "image-attribution-logger-icon-large-256.png",
+    "image-attribution-logger-icon-large-512.png",
+    "image-attribution-logger-icon-large-dark-256.png",
+    "image-attribution-logger-icon-large-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/neon/master",
+   "imageFiles": [
+    "image-attribution-logger-hero-1024.png",
+    "image-attribution-logger-hero-512.png",
+    "image-attribution-logger-hero-dark-1024.png",
+    "image-attribution-logger-hero-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/neon/wordmark",
+   "imageFiles": [
+    "image-attribution-logger-wordmark-dark@2x.png",
+    "image-attribution-logger-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/image-attribution-logger/wordmark",
+   "imageFiles": [
+    "image-attribution-logger-wordmark-dark.svg",
+    "image-attribution-logger-wordmark-dark@2x.png",
+    "image-attribution-logger-wordmark.svg",
+    "image-attribution-logger-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/neon-preview",
+   "imageFiles": [
+    "cheatsheets.png",
+    "citation-capture.png",
+    "fallacy-detector.png",
+    "image-attribution-logger.png",
+    "oat-cornerstone.png",
+    "reaper-insert-lyrics.png",
+    "reaper-react-bridge.png",
+    "riffkit.png",
+    "search-grid-toolbar-icon.png",
+    "search-grid.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/oat-cornerstone",
+   "imageFiles": [
+    "cornerstone.png",
+    "cornerstoneWide.png",
+    "oatCornerstoneBuilding.png",
+    "oatLogoGraniteGold.png"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/oat-cornerstone/exports",
+   "imageFiles": [
+    "app-icon-android-512.png",
+    "app-icon-ios-1024.png",
+    "email-header-600x200.png",
+    "favicon-180.png",
+    "favicon-64.png",
+    "github-avatar-400.png",
+    "github-profile-banner-1280x640.png",
+    "linkedin-banner-1584x396.png",
+    "linkedin-profile-400.png",
+    "oat-badge-large-200.png",
+    "oat-badge-small-100.png",
+    "oat-badge-square-400.png",
+    "substack-header-1456x816.png",
+    "substack-header-400w.png",
+    "substack-profile-256.png",
+    "twitter-banner-1500x500.png",
+    "vscode-extension-icon-128.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/oat-cornerstone/neon",
+   "imageFiles": [
+    "cornerstoneWide.png",
+    "oatCornerstoneBuilding.png",
+    "oatLogoGraniteGold.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/oat-cornerstone/neon/exports",
+   "imageFiles": [
+    "app-icon-android-512.png",
+    "app-icon-ios-1024.png",
+    "email-header-600x200.png",
+    "favicon-180.png",
+    "favicon-64.png",
+    "github-avatar-400.png",
+    "github-profile-banner-1280x640.png",
+    "linkedin-banner-1584x396.png",
+    "linkedin-profile-400.png",
+    "oat-badge-large-200.png",
+    "oat-badge-small-100.png",
+    "oat-badge-square-400.png",
+    "substack-header-1456x816.png",
+    "substack-header-400w.png",
+    "substack-profile-256.png",
+    "twitter-banner-1500x500.png",
+    "vscode-extension-icon-128.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/oat-cornerstone/night",
+   "imageFiles": [
+    "cornerstone-night-spotlight.png",
+    "cornerstone-night-storm.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/oat-cornerstone/winter",
+   "imageFiles": [
+    "cornerstone-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics",
+   "imageFiles": [
+    "reaper-insert-lyrics-brand-sheet.png",
+    "reaper-insert-lyrics-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/banner",
+   "imageFiles": [
+    "reaper-insert-lyrics-readme-1280x320-dark.png",
+    "reaper-insert-lyrics-readme-1280x320-dark.svg",
+    "reaper-insert-lyrics-readme-1280x320.png",
+    "reaper-insert-lyrics-readme-1280x320.svg",
+    "reaper-insert-lyrics-social-1280x640.png",
+    "reaper-insert-lyrics-social-1280x640.svg",
+    "reaper-insert-lyrics-social-hero-1280x640.png",
+    "reaper-insert-lyrics-social-hero-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/icon",
+   "imageFiles": [
+    "reaper-insert-lyrics-icon-128.png",
+    "reaper-insert-lyrics-icon-16.png",
+    "reaper-insert-lyrics-icon-32.png",
+    "reaper-insert-lyrics-icon-48.png",
+    "reaper-insert-lyrics-icon-512.png",
+    "reaper-insert-lyrics-icon-dark-128.png",
+    "reaper-insert-lyrics-icon-dark-16.png",
+    "reaper-insert-lyrics-icon-dark-32.png",
+    "reaper-insert-lyrics-icon-dark-48.png",
+    "reaper-insert-lyrics-icon-dark-512.png",
+    "reaper-insert-lyrics-icon-dark.svg",
+    "reaper-insert-lyrics-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/icon-hero",
+   "imageFiles": [
+    "reaper-insert-lyrics-icon-large-256.png",
+    "reaper-insert-lyrics-icon-large-512.png",
+    "reaper-insert-lyrics-icon-large-dark-256.png",
+    "reaper-insert-lyrics-icon-large-dark-512.png",
+    "reaper-insert-lyrics-icon-large-dark.svg",
+    "reaper-insert-lyrics-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/master",
+   "imageFiles": [
+    "reaper-insert-lyrics-hero-1024.png",
+    "reaper-insert-lyrics-hero-512.png",
+    "reaper-insert-lyrics-hero-dark-1024.png",
+    "reaper-insert-lyrics-hero-dark-512.png",
+    "reaper-insert-lyrics-hero-dark.svg",
+    "reaper-insert-lyrics-hero.svg",
+    "reaper-insert-lyrics-icon-dark.svg",
+    "reaper-insert-lyrics-icon.svg",
+    "reaper-insert-lyrics-wordmark-dark.svg",
+    "reaper-insert-lyrics-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/motion",
+   "imageFiles": [
+    "reaper-insert-lyrics-calm.png",
+    "reaper-insert-lyrics-night-spotlight.png",
+    "reaper-insert-lyrics-night-storm.png",
+    "reaper-insert-lyrics-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/neon/banner",
+   "imageFiles": [
+    "reaper-insert-lyrics-readme-1280x320-dark.png",
+    "reaper-insert-lyrics-readme-1280x320.png",
+    "reaper-insert-lyrics-social-1280x640.png",
+    "reaper-insert-lyrics-social-hero-1280x640.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/neon/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/neon/icon",
+   "imageFiles": [
+    "reaper-insert-lyrics-icon-128.png",
+    "reaper-insert-lyrics-icon-16.png",
+    "reaper-insert-lyrics-icon-32.png",
+    "reaper-insert-lyrics-icon-48.png",
+    "reaper-insert-lyrics-icon-512.png",
+    "reaper-insert-lyrics-icon-dark-128.png",
+    "reaper-insert-lyrics-icon-dark-16.png",
+    "reaper-insert-lyrics-icon-dark-32.png",
+    "reaper-insert-lyrics-icon-dark-48.png",
+    "reaper-insert-lyrics-icon-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/neon/icon-hero",
+   "imageFiles": [
+    "reaper-insert-lyrics-icon-large-256.png",
+    "reaper-insert-lyrics-icon-large-512.png",
+    "reaper-insert-lyrics-icon-large-dark-256.png",
+    "reaper-insert-lyrics-icon-large-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/neon/master",
+   "imageFiles": [
+    "reaper-insert-lyrics-hero-1024.png",
+    "reaper-insert-lyrics-hero-512.png",
+    "reaper-insert-lyrics-hero-dark-1024.png",
+    "reaper-insert-lyrics-hero-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/neon/wordmark",
+   "imageFiles": [
+    "reaper-insert-lyrics-wordmark-dark@2x.png",
+    "reaper-insert-lyrics-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-insert-lyrics/wordmark",
+   "imageFiles": [
+    "reaper-insert-lyrics-wordmark-dark.svg",
+    "reaper-insert-lyrics-wordmark-dark@2x.png",
+    "reaper-insert-lyrics-wordmark.svg",
+    "reaper-insert-lyrics-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge",
+   "imageFiles": [
+    "reaper-react-bridge-brand-sheet.png",
+    "reaper-react-bridge-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/banner",
+   "imageFiles": [
+    "reaper-react-bridge-readme-1280x320-dark.png",
+    "reaper-react-bridge-readme-1280x320-dark.svg",
+    "reaper-react-bridge-readme-1280x320.png",
+    "reaper-react-bridge-readme-1280x320.svg",
+    "reaper-react-bridge-social-1280x640.png",
+    "reaper-react-bridge-social-1280x640.svg",
+    "reaper-react-bridge-social-hero-1280x640.png",
+    "reaper-react-bridge-social-hero-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/exports",
+   "imageFiles": [
+    "apple-touch-icon-180.png",
+    "favicon-32.png",
+    "favicon.svg",
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg",
+    "favicon.svg",
+    "icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/icon",
+   "imageFiles": [
+    "reaper-react-bridge-icon-128.png",
+    "reaper-react-bridge-icon-16.png",
+    "reaper-react-bridge-icon-32.png",
+    "reaper-react-bridge-icon-48.png",
+    "reaper-react-bridge-icon-512.png",
+    "reaper-react-bridge-icon-dark-128.png",
+    "reaper-react-bridge-icon-dark-16.png",
+    "reaper-react-bridge-icon-dark-32.png",
+    "reaper-react-bridge-icon-dark-48.png",
+    "reaper-react-bridge-icon-dark-512.png",
+    "reaper-react-bridge-icon-dark.svg",
+    "reaper-react-bridge-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/icon-hero",
+   "imageFiles": [
+    "reaper-react-bridge-icon-large-256.png",
+    "reaper-react-bridge-icon-large-512.png",
+    "reaper-react-bridge-icon-large-dark-256.png",
+    "reaper-react-bridge-icon-large-dark-512.png",
+    "reaper-react-bridge-icon-large-dark.svg",
+    "reaper-react-bridge-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/master",
+   "imageFiles": [
+    "reaper-react-bridge-hero-1024.png",
+    "reaper-react-bridge-hero-512.png",
+    "reaper-react-bridge-hero-dark-1024.png",
+    "reaper-react-bridge-hero-dark-512.png",
+    "reaper-react-bridge-hero-dark.svg",
+    "reaper-react-bridge-hero.svg",
+    "reaper-react-bridge-icon-dark.svg",
+    "reaper-react-bridge-icon.svg",
+    "reaper-react-bridge-wordmark-dark.svg",
+    "reaper-react-bridge-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/motion",
+   "imageFiles": [
+    "reaper-react-bridge-calm.png",
+    "reaper-react-bridge-night-spotlight.png",
+    "reaper-react-bridge-night-storm.png",
+    "reaper-react-bridge-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/neon/banner",
+   "imageFiles": [
+    "reaper-react-bridge-readme-1280x320-dark.png",
+    "reaper-react-bridge-readme-1280x320.png",
+    "reaper-react-bridge-social-1280x640.png",
+    "reaper-react-bridge-social-hero-1280x640.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/neon/exports",
+   "imageFiles": [
+    "apple-touch-icon-180.png",
+    "favicon-32.png",
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/neon/icon",
+   "imageFiles": [
+    "reaper-react-bridge-icon-128.png",
+    "reaper-react-bridge-icon-16.png",
+    "reaper-react-bridge-icon-32.png",
+    "reaper-react-bridge-icon-48.png",
+    "reaper-react-bridge-icon-512.png",
+    "reaper-react-bridge-icon-dark-128.png",
+    "reaper-react-bridge-icon-dark-16.png",
+    "reaper-react-bridge-icon-dark-32.png",
+    "reaper-react-bridge-icon-dark-48.png",
+    "reaper-react-bridge-icon-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/neon/icon-hero",
+   "imageFiles": [
+    "reaper-react-bridge-icon-large-256.png",
+    "reaper-react-bridge-icon-large-512.png",
+    "reaper-react-bridge-icon-large-dark-256.png",
+    "reaper-react-bridge-icon-large-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/neon/master",
+   "imageFiles": [
+    "reaper-react-bridge-hero-1024.png",
+    "reaper-react-bridge-hero-512.png",
+    "reaper-react-bridge-hero-dark-1024.png",
+    "reaper-react-bridge-hero-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/neon/wordmark",
+   "imageFiles": [
+    "reaper-react-bridge-wordmark-dark@2x.png",
+    "reaper-react-bridge-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/reaper-react-bridge/wordmark",
+   "imageFiles": [
+    "reaper-react-bridge-wordmark-dark.svg",
+    "reaper-react-bridge-wordmark-dark@2x.png",
+    "reaper-react-bridge-wordmark.svg",
+    "reaper-react-bridge-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit",
+   "imageFiles": [
+    "riffkit-brand-sheet.png",
+    "riffkit-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/banner",
+   "imageFiles": [
+    "riffkit-readme-1280x320-dark.png",
+    "riffkit-readme-1280x320-dark.svg",
+    "riffkit-readme-1280x320.png",
+    "riffkit-readme-1280x320.svg",
+    "riffkit-social-1280x640.png",
+    "riffkit-social-1280x640.svg",
+    "riffkit-social-hero-1280x640.png",
+    "riffkit-social-hero-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports",
+   "imageFiles": [
+    "apple-touch-icon-180.png",
+    "favicon-32.png",
+    "favicon.svg",
+    "github-social-1280x640.png",
+    "icon-192.png",
+    "icon-512.png",
+    "icon-maskable-512.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/linux-hicolor/128x128/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/linux-hicolor/16x16/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/linux-hicolor/24x24/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/linux-hicolor/256x256/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/linux-hicolor/32x32/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/linux-hicolor/48x48/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/linux-hicolor/512x512/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/linux-hicolor/64x64/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/linux-hicolor/scalable/apps",
+   "imageFiles": [
+    "riffkit.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg",
+    "favicon.svg",
+    "icon-maskable.svg",
+    "icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/icon",
+   "imageFiles": [
+    "riffkit-icon-128.png",
+    "riffkit-icon-16.png",
+    "riffkit-icon-32.png",
+    "riffkit-icon-48.png",
+    "riffkit-icon-512.png",
+    "riffkit-icon-dark-128.png",
+    "riffkit-icon-dark-16.png",
+    "riffkit-icon-dark-32.png",
+    "riffkit-icon-dark-48.png",
+    "riffkit-icon-dark-512.png",
+    "riffkit-icon-dark.svg",
+    "riffkit-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/icon-hero",
+   "imageFiles": [
+    "riffkit-icon-large-256.png",
+    "riffkit-icon-large-512.png",
+    "riffkit-icon-large-dark-256.png",
+    "riffkit-icon-large-dark-512.png",
+    "riffkit-icon-large-dark.svg",
+    "riffkit-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/master",
+   "imageFiles": [
+    "riffkit-hero-1024.png",
+    "riffkit-hero-512.png",
+    "riffkit-hero-dark-1024.png",
+    "riffkit-hero-dark-512.png",
+    "riffkit-hero-dark.svg",
+    "riffkit-hero.svg",
+    "riffkit-icon-dark.svg",
+    "riffkit-icon.svg",
+    "riffkit-wordmark-dark.svg",
+    "riffkit-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/motion",
+   "imageFiles": [
+    "riffkit-calm.png",
+    "riffkit-night-spotlight.png",
+    "riffkit-night-storm.png",
+    "riffkit-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/banner",
+   "imageFiles": [
+    "riffkit-readme-1280x320-dark.png",
+    "riffkit-readme-1280x320.png",
+    "riffkit-social-1280x640.png",
+    "riffkit-social-hero-1280x640.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/exports",
+   "imageFiles": [
+    "apple-touch-icon-180.png",
+    "favicon-32.png",
+    "github-social-1280x640.png",
+    "icon-192.png",
+    "icon-512.png",
+    "icon-maskable-512.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/exports/linux-hicolor/128x128/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/exports/linux-hicolor/16x16/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/exports/linux-hicolor/24x24/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/exports/linux-hicolor/256x256/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/exports/linux-hicolor/32x32/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/exports/linux-hicolor/48x48/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/exports/linux-hicolor/512x512/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/exports/linux-hicolor/64x64/apps",
+   "imageFiles": [
+    "riffkit.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/icon",
+   "imageFiles": [
+    "riffkit-icon-128.png",
+    "riffkit-icon-16.png",
+    "riffkit-icon-32.png",
+    "riffkit-icon-48.png",
+    "riffkit-icon-512.png",
+    "riffkit-icon-dark-128.png",
+    "riffkit-icon-dark-16.png",
+    "riffkit-icon-dark-32.png",
+    "riffkit-icon-dark-48.png",
+    "riffkit-icon-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/icon-hero",
+   "imageFiles": [
+    "riffkit-icon-large-256.png",
+    "riffkit-icon-large-512.png",
+    "riffkit-icon-large-dark-256.png",
+    "riffkit-icon-large-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/master",
+   "imageFiles": [
+    "riffkit-hero-1024.png",
+    "riffkit-hero-512.png",
+    "riffkit-hero-dark-1024.png",
+    "riffkit-hero-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/neon/wordmark",
+   "imageFiles": [
+    "riffkit-wordmark-dark@2x.png",
+    "riffkit-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/riffkit/wordmark",
+   "imageFiles": [
+    "riffkit-wordmark-dark.svg",
+    "riffkit-wordmark-dark@2x.png",
+    "riffkit-wordmark.svg",
+    "riffkit-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid",
+   "imageFiles": [
+    "search-grid-brand-sheet.png",
+    "search-grid-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/banner",
+   "imageFiles": [
+    "search-grid-readme-1280x320-dark.png",
+    "search-grid-readme-1280x320-dark.svg",
+    "search-grid-readme-1280x320.png",
+    "search-grid-readme-1280x320.svg",
+    "search-grid-social-1280x640.png",
+    "search-grid-social-1280x640.svg",
+    "search-grid-social-hero-1280x640.png",
+    "search-grid-social-hero-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/chrome-web-store",
+   "imageFiles": [
+    "search-grid-marquee-1400x560.png",
+    "search-grid-promo-small-440x280.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/chrome-web-store/extension-icons",
+   "imageFiles": [
+    "icon128.png",
+    "icon128.svg",
+    "icon16.png",
+    "icon32.png",
+    "icon48.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/exports",
+   "imageFiles": [
+    "chrome-extension-icon128.png",
+    "chrome-extension-icon16.png",
+    "chrome-extension-icon32.png",
+    "chrome-extension-icon48.png",
+    "cws-marquee-1400x560.png",
+    "cws-promo-small-440x280.png",
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg",
+    "cws-marquee-1400x560.svg",
+    "cws-promo-small-440x280.svg",
+    "icon-cws128.svg",
+    "icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/icon",
+   "imageFiles": [
+    "search-grid-icon-128.png",
+    "search-grid-icon-16.png",
+    "search-grid-icon-32.png",
+    "search-grid-icon-48.png",
+    "search-grid-icon-512.png",
+    "search-grid-icon-dark-128.png",
+    "search-grid-icon-dark-16.png",
+    "search-grid-icon-dark-32.png",
+    "search-grid-icon-dark-48.png",
+    "search-grid-icon-dark-512.png",
+    "search-grid-icon-dark.svg",
+    "search-grid-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/icon-hero",
+   "imageFiles": [
+    "search-grid-icon-large-256.png",
+    "search-grid-icon-large-512.png",
+    "search-grid-icon-large-dark-256.png",
+    "search-grid-icon-large-dark-512.png",
+    "search-grid-icon-large-dark.svg",
+    "search-grid-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/master",
+   "imageFiles": [
+    "search-grid-hero-1024.png",
+    "search-grid-hero-512.png",
+    "search-grid-hero-dark-1024.png",
+    "search-grid-hero-dark-512.png",
+    "search-grid-hero-dark.svg",
+    "search-grid-hero.svg",
+    "search-grid-icon-dark.svg",
+    "search-grid-icon.svg",
+    "search-grid-wordmark-dark.svg",
+    "search-grid-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/motion",
+   "imageFiles": [
+    "search-grid-calm.png",
+    "search-grid-night-spotlight.png",
+    "search-grid-night-storm.png",
+    "search-grid-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/neon/banner",
+   "imageFiles": [
+    "search-grid-readme-1280x320-dark.png",
+    "search-grid-readme-1280x320.png",
+    "search-grid-social-1280x640.png",
+    "search-grid-social-hero-1280x640.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/neon/chrome-web-store",
+   "imageFiles": [
+    "search-grid-marquee-1400x560.png",
+    "search-grid-promo-small-440x280.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/neon/chrome-web-store/extension-icons",
+   "imageFiles": [
+    "icon128.png",
+    "icon16.png",
+    "icon32.png",
+    "icon48.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/neon/exports",
+   "imageFiles": [
+    "chrome-extension-icon128.png",
+    "chrome-extension-icon16.png",
+    "chrome-extension-icon32.png",
+    "chrome-extension-icon48.png",
+    "cws-marquee-1400x560.png",
+    "cws-promo-small-440x280.png",
+    "github-social-1280x640.png",
+    "og-image-1200x630.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/neon/icon",
+   "imageFiles": [
+    "search-grid-icon-128.png",
+    "search-grid-icon-16.png",
+    "search-grid-icon-32.png",
+    "search-grid-icon-48.png",
+    "search-grid-icon-512.png",
+    "search-grid-icon-dark-128.png",
+    "search-grid-icon-dark-16.png",
+    "search-grid-icon-dark-32.png",
+    "search-grid-icon-dark-48.png",
+    "search-grid-icon-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/neon/icon-hero",
+   "imageFiles": [
+    "search-grid-icon-large-256.png",
+    "search-grid-icon-large-512.png",
+    "search-grid-icon-large-dark-256.png",
+    "search-grid-icon-large-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/neon/master",
+   "imageFiles": [
+    "search-grid-hero-1024.png",
+    "search-grid-hero-512.png",
+    "search-grid-hero-dark-1024.png",
+    "search-grid-hero-dark-512.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/neon/wordmark",
+   "imageFiles": [
+    "search-grid-wordmark-dark@2x.png",
+    "search-grid-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/search-grid/wordmark",
+   "imageFiles": [
+    "search-grid-wordmark-dark.svg",
+    "search-grid-wordmark-dark@2x.png",
+    "search-grid-wordmark.svg",
+    "search-grid-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/skillsinator",
+   "imageFiles": [
+    "skillsinator-brand-sheet.png",
+    "skillsinator-brand-sheet.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/skillsinator/banner",
+   "imageFiles": [
+    "skillsinator-readme-1280x320-dark.png",
+    "skillsinator-readme-1280x320-dark.svg",
+    "skillsinator-readme-1280x320.png",
+    "skillsinator-readme-1280x320.svg",
+    "skillsinator-social-1280x640.png",
+    "skillsinator-social-1280x640.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/skillsinator/exports",
+   "imageFiles": [
+    "github-social-1280x640.png",
+    "og-image-1200x630.png",
+    "vscode-marketplace-icon-128.png",
+    "vscode-view-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/skillsinator/exports/svg",
+   "imageFiles": [
+    "card-1200x630.svg",
+    "card-1280x640.svg",
+    "icon.svg",
+    "vscode-view-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/skillsinator/icon",
+   "imageFiles": [
+    "skillsinator-icon-128.png",
+    "skillsinator-icon-16.png",
+    "skillsinator-icon-32.png",
+    "skillsinator-icon-48.png",
+    "skillsinator-icon-512.png",
+    "skillsinator-icon-dark-128.png",
+    "skillsinator-icon-dark-16.png",
+    "skillsinator-icon-dark-32.png",
+    "skillsinator-icon-dark-48.png",
+    "skillsinator-icon-dark-512.png",
+    "skillsinator-icon-dark.svg",
+    "skillsinator-icon.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/skillsinator/icon-hero",
+   "imageFiles": [
+    "skillsinator-icon-large-256.png",
+    "skillsinator-icon-large-512.png",
+    "skillsinator-icon-large-dark-256.png",
+    "skillsinator-icon-large-dark-512.png",
+    "skillsinator-icon-large-dark.svg",
+    "skillsinator-icon-large.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/skillsinator/master",
+   "imageFiles": [
+    "skillsinator-hero-1024.png",
+    "skillsinator-hero-512.png",
+    "skillsinator-hero-dark-1024.png",
+    "skillsinator-hero-dark-512.png",
+    "skillsinator-hero-dark.svg",
+    "skillsinator-hero.svg",
+    "skillsinator-icon-dark.svg",
+    "skillsinator-icon.svg",
+    "skillsinator-wordmark-dark.svg",
+    "skillsinator-wordmark.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/skillsinator/motion",
+   "imageFiles": [
+    "skillsinator-calm.png",
+    "skillsinator-night-spotlight.png",
+    "skillsinator-night-storm.png",
+    "skillsinator-snow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "brand/skillsinator/wordmark",
+   "imageFiles": [
+    "skillsinator-wordmark-dark.svg",
+    "skillsinator-wordmark-dark@2x.png",
+    "skillsinator-wordmark.svg",
+    "skillsinator-wordmark@2x.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/CNG/cng-full-doc",
+   "imageFiles": [
+    "cng-full-doc-pullquote-theTechIndustryIsQuietlyPivoting.png",
+    "cng-full-doc-pullquote-whyAreWeTreatingADomestic.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/CNG/cng-manifesto",
+   "imageFiles": [
+    "cng-manifesto-pullquote-theMountainsDidntMoveTheAir-v002.png",
+    "cng-manifesto-pullquote-theMountainsDidntMoveTheAir.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/CNG/cng-refinery-restructuring",
+   "imageFiles": [
+    "cng-refinery-restructuring-pullquote-theIndustryDoesNotShrinkInto.png",
+    "cng-refinery-restructuring-pullquote-theManagedDeclineOfCommodityFuel.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/CNG/part-01",
+   "imageFiles": [
+    "part01-chart-co2PerMmbtu.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/CNG/part-03",
+   "imageFiles": [
+    "part03-chart-co2PerEnergy.png",
+    "part03-chart-transitBusFuel.png",
+    "part03-pullquote-cngConversionBaysHadReplacedShuttered.png",
+    "part03-pullquote-theKindOfProblemsYouCan.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/CNG/part-04",
+   "imageFiles": [
+    "part04-diagram-decarbonizationPhases.png",
+    "part04-diagram-refineryProducts.png",
+    "part04-pullquote-americaHadntJustTransitionedItsFuel.png",
+    "part04-pullquote-americansToleratedTheInconvenienceOfVapor.png",
+    "part04-pullquote-theProfitModelShiftedFromHighmargin.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/CNG/part-06",
+   "imageFiles": [
+    "part06-pullquote-cngIsNotTheDestination.png",
+    "part06-pullquote-inJanuary2011LosAngelesMetro.png",
+    "part06-table-metric.png",
+    "part06-table-pollutant.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/cng-series/part-109",
+   "imageFiles": [
+    "part109-table-metric-2026-12-phone.png",
+    "part109-table-metric-2026-12.png",
+    "part109-table-metric.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/conquest-genetics/part-01",
+   "imageFiles": [
+    "part01-pullquote-theNewestStrandOfThatWeb.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/engineered-adequacy/education-followup",
+   "imageFiles": [
+    "education-followup-pullquote-physicalRealityDoesntCareAboutPolitics.png",
+    "education-followup-pullquote-whatIDidntKnowThenWas.png",
+    "education-followup-pullquote-whatWereMissingIsntTechnologyIts.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/engineered-adequacy/ever-wish-the-dot-was-notified",
+   "imageFiles": [
+    "ever-wish-the-dot-was-notified-pullquote-theCarAlreadyKnowsAboutThe.png",
+    "ever-wish-the-dot-was-notified-pullquote-theImuSignatureOfADeveloping.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/engineered-adequacy/refinery-part1",
+   "imageFiles": [
+    "refinery-part1-pullquote-theCngConversionDoesntJustChange.png",
+    "refinery-part1-pullquote-whenYouConvertAllPassengerVehicles.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/family-history/armand-bayou-protest",
+   "imageFiles": [
+    "armand-bayou-protest-pullquote-iHadNoIdeaWhatA.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/family-history/christmas-final",
+   "imageFiles": [
+    "christmas-final-pullquote-iHadTwoHoursItWas.png",
+    "christmas-final-pullquote-noIncompleteToFinishNoCourse.png",
+    "christmas-final-pullquote-whatIKnowIsThatCe.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/family-history/tom-and-shirley-tokyo",
+   "imageFiles": [
+    "tom-and-shirley-tokyo-pullquote-baseHousingWasAcrossTheStreet.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/standalone/already-doing-it",
+   "imageFiles": [
+    "already-doing-it-chart-hillfortTop100.png",
+    "already-doing-it-diagram-adaptiveSurvey.png",
+    "already-doing-it-pullquote-aCatastropheAndARescueReadable.png",
+    "already-doing-it-pullquote-everyYearTheArchiveShrinksEvery.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/standalone/distributed-solar-energy-strategy",
+   "imageFiles": [
+    "distributed-solar-energy-strategy-pullquote-localizedGenerationWithStreamlinedInterconnectionIsnt.png",
+    "distributed-solar-energy-strategy-pullquote-theExpensivePartIsntGenerationitsTransmission.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/standalone/image-attribution-bookmarklet",
+   "imageFiles": [
+    "bookmarklet-diagram-captureFlow.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/standalone/medi-ai-hearing-context-aware-attenuation",
+   "imageFiles": [
+    "medi-ai-hearing-pullquote-studiesConsistentlyShowHearingLossIs.png",
+    "medi-ai-hearing-pullquote-theMarketEntryPointIsRetail.png",
+    "medi-ai-hearing-pullquote-whenTheEnvironmentIsADomestic.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/standalone/pipeline-lies",
+   "imageFiles": [
+    "pipeline-lies-pullquote-theOneThingYouCouldNot.png",
+    "pipeline-lies-pullquote-theProfessionCannotExternalizeTheCost.png",
+    "pipeline-lies-pullquote-timelessPrinciplesDontBecomeObsoleteThey.png",
+    "pipeline-lies-pullquote-youCannotWakeUpOneMorning.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/standalone/sop-is-the-program",
+   "imageFiles": [
+    "sop-is-the-program-pullquote-forDecadesSoftwareArchitectureSolvedOne.png",
+    "sop-is-the-program-pullquote-whatAssumptionsAboutSoftwareArchitectureAre.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/standalone/substack-article-draft",
+   "imageFiles": [
+    "substack-article-draft-pullquote-iKnowWhatInfrastructureCostsinMoney.png",
+    "substack-article-draft-pullquote-theSkillIsntWritingCodeAnymore.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/standalone/the-forty-year-mistake",
+   "imageFiles": [
+    "the-forty-year-mistake-pullquote-nuclearsComplexityIsJustifiedByIts.png",
+    "the-forty-year-mistake-pullquote-whatWereMissingIsntTechnologyIts.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/standalone/universal-code",
+   "imageFiles": [
+    "universal-code-pullquote-ifYouHaveEatenCheeseRecently.png",
+    "universal-code-pullquote-syntheticBiologyIsNowAPlatform.png",
+    "universal-code-pullquote-theDesignbuildtestCycleThatTookYears.png",
+    "universal-code-pullquote-theFoldIsTheFunctionThe.png",
+    "universal-code-pullquote-theSourceOfTheInstructionsIs.png",
+    "universal-code-pullquote-theUniversalityOfTheCodeMeans.png",
+    "universal-code-pullquote-weAreNowWritingTheRevision.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/appendix-e-cyber-scada-doctrine",
+   "imageFiles": [
+    "appendix-e-cyber-scada-doctrine-pullquote-dataRequiresInstrumentationThatReportsIts.png",
+    "appendix-e-cyber-scada-doctrine-pullquote-theStreamGaugeNearestCampMystic.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/aquifer-recalcitrant-story",
+   "imageFiles": [
+    "aquifer-recalcitrant-story-pullquote-aLandlockedFullyIsolatedBasinWith.png",
+    "aquifer-recalcitrant-story-pullquote-aRestorationDoctrineThatStopsAt.png",
+    "aquifer-recalcitrant-story-pullquote-noSubstituteRevenueStreamBuysBack.png",
+    "aquifer-recalcitrant-story-pullquote-thePhysicsThatLetAnUpstream.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/aquifer-restoration-doctrine",
+   "imageFiles": [
+    "aquifer-restoration-doctrine-pullquote-waterUtilitiesMeterEveryGallonThat.png",
+    "aquifer-restoration-doctrine-pullquote-youCannotFinanceRegulateOrTrade.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/common",
+   "imageFiles": [
+    "MEWIS.png",
+    "enforcing-neutrality.png",
+    "series-index.jpg",
+    "truck-illustration.webp",
+    "watershed-diagnostic.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/manifesto",
+   "imageFiles": [
+    "Downtown_Fresno_with_mountains_.jpg",
+    "nileBendNasa.jpg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-01",
+   "imageFiles": [
+    "part01-diagram-retentionOptions.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-02",
+   "imageFiles": [
+    "part02-diagram-basraFailureChain.png",
+    "part02-diagram-retentionModel.png",
+    "part02-diagram-smsHeartbeat.png",
+    "part02-diagram-threeControls.png",
+    "part02-diagram-wastewaterBridge.png",
+    "part02-pullquote-theApprenticesRealCompensationIsCertification.png",
+    "part02-pullquote-theBestChlorinationPumpInThe.png",
+    "part02-pullquote-transparencyIsTheCollateral.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-03",
+   "imageFiles": [
+    "part03-chart-neutralBodyBudgets.png",
+    "part03-diagram-enforcementCase.png",
+    "part03-diagram-phases.png",
+    "part03-diagram-rapidDeployment.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-04",
+   "imageFiles": [
+    "part04-diagram-coloradoPillars.png",
+    "part04-diagram-failureModeTiers.png",
+    "part04-diagram-fourFatalFlaws.png",
+    "part04-diagram-hostageParadox.png",
+    "part04-diagram-migrationDominoes.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-05",
+   "imageFiles": [
+    "part05-table1-watershed-triage.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-07",
+   "imageFiles": [
+    "part07-diagram-surgeSequence.png",
+    "part7-diagram.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-08",
+   "imageFiles": [
+    "part08-diagram-bespokeVsStandardized.png",
+    "part8-linkedin-promo.jpeg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-09",
+   "imageFiles": [
+    "aLongPipelineStretchesAcrossTheAridDesertProvidingACrucialTransportationRouteForOilOrGasRigidIndustrialPipelinesContrastingWithSoftSandDunesAiGeneratedPremiumAigeneratedImage.jpg",
+    "gwetcBondStructure.png",
+    "gwetcCommsRevenue.png",
+    "gwetcCostComparison.png",
+    "gwetcCrossSection.png",
+    "gwetcCrossSection.svg",
+    "gwetcDebtWaterfall.png",
+    "gwetcGasRevenue.png",
+    "gwetcIndustrialHubs.png",
+    "gwetcIndustrialHubs.svg",
+    "gwetcJordanTimeline.png",
+    "gwetcPowerRevenue.png",
+    "gwetcRailRevenue.png",
+    "gwetcRevenueBreakdown-25yr.png",
+    "gwetcRevenueBreakdown.png",
+    "gwetcRevenueRamp.png",
+    "gwetcRisk1Collection.png",
+    "gwetcRisk2Sabotage.png",
+    "gwetcRisk3Expropriation.png",
+    "gwetcRisk4Technology-25yr.png",
+    "gwetcRisk4Technology.png",
+    "gwetcRisk5Climate.png",
+    "gwetcWaterPricing.png",
+    "part09-map-australia-preview.png",
+    "part09-map-centralAsia-preview.png",
+    "part09-map-levant-preview.png",
+    "part09-map-mesopotamian-preview.png",
+    "part09-map-northAfrica-preview.png",
+    "part09-table-year-25yr.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-10",
+   "imageFiles": [
+    "nile-delta-nasa.jpg",
+    "northAfricaNodes.png",
+    "part10-diagram-threeYearCycle.png",
+    "part10-diagram-twoCorps.png",
+    "part10-diagram-whoBuildsCertifiesOperates.png",
+    "part10-pullquote-andTheJordanPilot3Billion-25yr.png",
+    "part10-pullquote-andTheJordanPilot3Billion.png",
+    "part10-pullquote-egyptIsNotWaterpoor.png",
+    "part10-pullquote-egyptIsNotWaterpoorItHas-v002.png",
+    "part10-pullquote-egyptIsNotWaterpoorItHas.png",
+    "part10-pullquote-gwetcBundlingCreatesMutualDependence.png",
+    "part10-pullquote-ruralAlaskaRemainsWithoutWaterInfrastructure.png",
+    "part10-pullquote-sharedInfrastructureCreatesMutualVulnerabilityEach.png",
+    "part10-pullquote-tunisiaAt415MpersonyearIsBelow.png",
+    "part10-pullquote-whenProfitIsTheOnlyObjective-v002.png",
+    "part10-pullquote-whenProfitIsTheOnlyObjective.png",
+    "part10-table-failureMode.png",
+    "part10-table-phase-25yr.png",
+    "part10-table-phase.png",
+    "part10-table-stream.png",
+    "part10-table-year-25yr.png",
+    "part10-table-year.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/part-11",
+   "imageFiles": [
+    "part11-chart-sidcLevy.png",
+    "part11-diagram-dividedTerritory-phone.png",
+    "part11-diagram-dividedTerritory.png",
+    "part11-diagram-enforcementLadder-phone.png",
+    "part11-diagram-enforcementLadder.png",
+    "part11-diagram-gerLifecycle-phone.png",
+    "part11-diagram-gerLifecycle.png",
+    "part11-pullquote-itWontEndAWarIt.png",
+    "part11-pullquote-partViiisRuleAppliesToInstitutions.png",
+    "part11-pullquote-theIaeasTeethAreBorrowedFrom.png",
+    "part11-table-gerRequirements-phone.png",
+    "part11-table-gerRequirements.png",
+    "part11-table-sidcRequirements-phone.png",
+    "part11-table-sidcRequirements.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/roadmap",
+   "imageFiles": [
+    "roadmap-diagram-registryDimensions.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/water-arabian-peninsula-gcc-railway",
+   "imageFiles": [
+    "water-arabian-peninsula-gcc-railway-pullquote-infrastructureThatPaysForItselfGets.png",
+    "water-arabian-peninsula-gcc-railway-pullquote-iranOperatingSmrpoweredDesalOnA.png",
+    "water-arabian-peninsula-gcc-railway-pullquote-rechargeRatesMeasuredInMillimetersPer.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/water-dispatch-one-year-at-a-time",
+   "imageFiles": [
+    "water-dispatch-one-year-at-a-time-chart-flamingGorgeStorage.png",
+    "water-dispatch-one-year-at-a-time-pullquote-emergencyMeasuresAreNotPolicyThey.png",
+    "water-dispatch-one-year-at-a-time-pullquote-whenTheReservoirDropsCitiesAnd.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/water-doctrine-appendix-b-flood",
+   "imageFiles": [
+    "water-doctrine-appendix-b-flood-pullquote-currentFloodMitigationReliesOnPermanent.png",
+    "water-doctrine-appendix-b-flood-pullquote-iAmAdvocatingForASystem.png",
+    "water-doctrine-appendix-b-flood-pullquote-inAFlashFloodRoadNetworks.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/water-vlcc-first-responder",
+   "imageFiles": [
+    "water-vlcc-first-responder-pullquote-sometimesTheDifferenceBetweenAnImpossible.png",
+    "water-vlcc-first-responder-pullquote-whenElectricalGridsFailwhetherFromWar.png",
+    "water-vlcc-first-responder-pullquote-whereRailAccessIsDisruptedHeavylift.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "generated/water-series/yemen-water-runs-downhill",
+   "imageFiles": [
+    "yemen-water-runs-downhill-pullquote-decentralizedTreatmentSkipsTheMostExpensive.png",
+    "yemen-water-runs-downhill-pullquote-gasEnginesCanDriveThePumps.png",
+    "yemen-water-runs-downhill-pullquote-nobodyBuildsAWaterParkWhere.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "photos/water-series/part-09",
+   "imageFiles": [
+    "anAerialPhotographyOfARoadBetweenTheDesertFreeStockPhoto.jpeg",
+    "anEmptyRoadInTheMiddleOfADesertPhotoTravelImageOnUnsplash.jpg",
+    "blackConcreteRoadSurroundedByBrownRocksPhotoFreeWallpaperImageOnUnsplash.jpg",
+    "greyAsphaltRoadOnDesertDuringDaytimePhotoFreeSunImageOnUnsplash.jpg",
+    "highVoltagePowerLinesAtSunsetFreeStockPhoto.jpeg",
+    "loneRoadGoingToMountainsPhotoFreeTravelImageOnUnsplash.jpg",
+    "silhouetteOfTransmissionTowersAtSunsetFreeStockPhoto.jpeg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "standalone/dna-and-genome",
+   "imageFiles": [
+    "dnaAndGenome_thumbnail.png",
+    "pullquote-librarian-v2.png",
+    "pullquote-librarian.png",
+    "pullquote-not-similar-v2.png",
+    "pullquote-not-similar.png",
+    "pullquote-read-it-v2.png",
+    "pullquote-read-it.png",
+    "sequencing_timeline.png",
+    "sequencing_timeline_v2.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "standalone/sop-is-the-program",
+   "imageFiles": [
+    "new-stack-diagram.png",
+    "new-stack-diagram.svg",
+    "old-stack-diagram.png",
+    "old-stack-diagram.svg",
+    "sop-excerpt-style.png",
+    "sop-excerpt-style.svg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "standalone/sop-is-the-program/blockquotes",
+   "imageFiles": [
+    "blockquote-02.png",
+    "blockquote-03.png",
+    "blockquote-04.png",
+    "blockquote-05.png",
+    "blockquote-06.png",
+    "blockquote-07.png",
+    "blockquote-08.png",
+    "blockquote-09.png",
+    "blockquote-10.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "standalone/universalCode/blockquotes",
+   "imageFiles": [
+    "blockquote-01.png",
+    "blockquote-02.png",
+    "blockquote-03.png",
+    "blockquote-04.png",
+    "blockquote-05.png",
+    "blockquote-06.png",
+    "blockquote-07.png",
+    "blockquote-08.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "water-series/common",
+   "imageFiles": [
+    "PlanetaryAquiferRegistry.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "water-series/common/AridRegion",
+   "imageFiles": [
+    "Arid Region.png"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "water-series/part-08/infrastructureCorridor",
+   "imageFiles": [
+    "infrastructureCorridor.webp"
+   ],
+   "missing": [
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "water-series/part-09/anAerialViewOfALargeFieldOfWaterTanksPhotoFreeAnkaraImageOnUnsplash",
+   "imageFiles": [
+    "anAerialViewOfALargeFieldOfWaterTanksPhotoFreeAnkaraImageOnUnsplash.jpg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "water-series/part-09/scenicViewOfLakePowellsRedRockFormationsFreeStockPhoto",
+   "imageFiles": [
+    "scenicViewOfLakePowellsRedRockFormationsFreeStockPhoto.jpeg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  },
+  {
+   "folder": "water-series/part-09/viewOfAPondAtASewageTreatmentFreeStockPhoto",
+   "imageFiles": [
+    "viewOfAPondAtASewageTreatmentFreeStockPhoto.jpeg"
+   ],
+   "missing": [
+    "url.txt",
+    "license.txt",
+    "photographer.txt"
+   ]
+  }
+ ]
+}

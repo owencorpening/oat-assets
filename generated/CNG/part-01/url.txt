@@ -1,0 +1,1 @@
+Owen Corpening original — charts and diagrams drawn by generated/image-gaps/make_image_gap_figures.py (data and sources: generated/image-gaps/sources.md). First added 2026-12-22 in commit 8c1e6b9.

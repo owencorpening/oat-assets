@@ -1,0 +1,2 @@
+part07-diagram-surgeSequence.png: Owen Corpening
+part7-diagram.png: ChatGPT, GPT-4o (AI generated)
