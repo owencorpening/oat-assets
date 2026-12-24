@@ -1,2 +1,1 @@
 nileBendNasa.jpg: https://commons.wikimedia.org/wiki/File:Egypt_-_2003_-_MODIS.jpg (from https://visibleearth.nasa.gov/images/64868/egypt, which now opens a general NASA page). It is not NASA's "Nile Bend, Egypt" picture, whatever the file name says.
-Downtown_Fresno_with_mountains_.jpg: https://commons.wikimedia.org/wiki/File:Downtown_Fresno_with_mountains_.jpg (deleted 2026-08-10 as a copyright violation: https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Downtown_Fresno_Skyline_With_Mountains.jpg_and_derivatives)
