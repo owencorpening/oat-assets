@@ -5,8 +5,8 @@
 | Folder | Product | What's in it | How it was made | Notes |
 |---|---|---|---|---|
 | `oat-cornerstone/` | OAT | Cornerstone photos (the site hero), night and winter versions with motion loops, neon versions, exports (icons, favicons, banners, badges) | Originals: ChatGPT (GPT-4o image generation). Night: `scripts/cornerstone-night.py`. Snow: `scripts/cornerstone-snow.py`. Neon: `neon-preview/make/` | `notes.txt`, `winter/notes.txt` |
-| `AppliedThinkingBanner/` | OAT (post banner) | Banner | Photo; source in `url.txt` | none (`url.txt`, `photographer.txt`, `license.txt`) |
-| `Pennybacker/` | OAT (Pennybacker Bridge banners) | Banners | unknown (its `url.txt`, `photographer.txt` and `license.txt` are empty) | none |
+| `AppliedThinkingBanner/` | OAT (post banner) | Banner | Photo (CC0); source in `url.txt` | none (`url.txt`, `photographer.txt`, `license.txt`) |
+| `Pennybacker/` | OAT (Pennybacker Bridge banners) | Banners | Photo (CC0); source in `url.txt` | none (`url.txt`, `photographer.txt`, `license.txt`) |
 | `search-grid/` | Search Grid | Icon, hero, wordmark, banner, motion, Chrome Web Store art, neon | Brand-kit generator | `notes.txt` |
 | `cheatsheets/` | Cheatsheets | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
 | `citation-capture/` | Sectionmark | Icon, hero, wordmark, banner, motion, neon | Brand-kit generator | `notes.txt` |
