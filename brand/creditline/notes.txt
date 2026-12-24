@@ -1,7 +1,7 @@
 CreditLine — Brand Asset Notes
 ================================
 
-Log any image's credit line to your own Google Sheet in one click.
+Save any image with its source, photographer and license.
 Endorsed OAT tool: wordmark and cards carry "AN OAT TOOL".
 
 FOLDERS
@@ -18,7 +18,7 @@ icon/ wordmark/ banner/ icon-hero/ chrome-web-store/
 
 PLATFORMS
 ---------
-Chrome extension (plus a bookmarklet, which carries no icon): the four extension icons, the store icon (96 px art in 128), the small promo tile and the marquee.
+Chrome extension on the Chrome Web Store: the four extension icons, the store icon (96 px art in 128), the small promo tile and the marquee.
 
 MOTION
 ------
