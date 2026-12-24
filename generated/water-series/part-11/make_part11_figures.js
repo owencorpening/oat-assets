@@ -33,7 +33,8 @@ const TABLE_CSS = `
   thead tr{border-bottom:2px solid #94d2bd}
   th,td{border-right:1px solid #94d2bd}
   th:last-child,td:last-child{border-right:none}
-  .wide th{font-size:16px;padding:10px 14px;white-space:nowrap}
+  .wide th{font-size:16px;padding:10px 14px;vertical-align:bottom}
+  .wide table{width:min-content}
   .wide td{font-size:15px;padding:9px 14px;white-space:nowrap}
   .wide tr.even td{background:#f0f7f8}
   #fig.phone{padding:0;width:340px}
@@ -54,7 +55,10 @@ function table(csv, phone) {
       rows.map(r => `<tr><td class="req" colspan="${r.length - 1}">${esc(r[0])}</td></tr>` +
         `<tr>${r.slice(1).map(c => `<td>${cell(c)}</td>`).join('')}</tr>`).join('') + '</tbody>';
   } else {
-    html = `<thead><tr>${head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>` +
+    // Headers wrap between words (never at a hyphen) so a wide table stays
+    // readable at the site's 560 px column.
+    const words = h => h.split(' ').map(x => `<span style="white-space:nowrap">${esc(x)}</span>`).join(' ');
+    html = `<thead><tr>${head.map(h => `<th>${words(h)}</th>`).join('')}</tr></thead><tbody>` +
       rows.map((r, i) => `<tr class="${i % 2 ? 'odd' : 'even'}">${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('') + '</tbody>';
   }
   return page(TABLE_CSS, phone, `<table>${html}</table>`);
