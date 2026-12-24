@@ -17,3 +17,4 @@ be checked against the handbook.
 - `part02-diagram-wastewaterBridge.png`: section 5, "The Wastewater Bridge", the three outputs at each hub.
 - `part02-diagram-basraFailureChain.png`: section 6, the Basra treatment plant story.
 - `part02-diagram-smsHeartbeat.png`: section 6, "Schedule: The SMS Heartbeat".
+- `part02-diagram-retentionModel.png`: section 4, "Build With the Hands That Live Here", the four parts of the retention model (added 2026-12-24 for oat-content issue #141). Labelled as the article's proposal.
