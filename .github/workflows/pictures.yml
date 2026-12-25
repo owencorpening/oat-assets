@@ -1,0 +1,37 @@
+name: Pictures
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2 # this commit and the one before it
+          persist-credentials: false
+      # The checker lives in oat-tools. A fixed commit: raise it by hand.
+      - uses: actions/checkout@v7
+        with:
+          repository: owencorpening/oat-tools
+          ref: fe41d0d3fee2040abd4363f3d9a400cf0966bd25
+          path: .oat-tools
+          sparse-checkout: tools/assets
+          persist-credentials: false
+      - run: node --test scripts/check-pictures.test.mjs
+        env:
+          OAT_TOOLS_PATH: ${{ github.workspace }}/.oat-tools
+      # A pull request is compared with main; a push with what main was before it.
+      - run: |
+          if [ -n "$BEFORE" ]; then git fetch -q --depth=1 origin "$BEFORE"; fi
+          node scripts/check-pictures.mjs --base "${BEFORE:-HEAD^1}"
+        env:
+          BEFORE: ${{ github.event.before }}
+          OAT_TOOLS_PATH: ${{ github.workspace }}/.oat-tools
