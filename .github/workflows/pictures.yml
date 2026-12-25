@@ -33,5 +33,6 @@ jobs:
           if [ -n "$BEFORE" ]; then git fetch -q --depth=1 origin "$BEFORE"; fi
           node scripts/check-pictures.mjs --base "${BEFORE:-HEAD^1}"
         env:
-          BEFORE: ${{ github.event.before }}
+          # Updates to a pull request have a "before" too: its last push, which would hide older commits.
+          BEFORE: ${{ github.event_name == 'push' && github.event.before || '' }}
           OAT_TOOLS_PATH: ${{ github.workspace }}/.oat-tools
