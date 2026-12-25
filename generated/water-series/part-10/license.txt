@@ -1,3 +1,4 @@
 nile-delta-nasa.jpg: public domain (NASA Earth Observatory; Landsat data from the U.S. Geological Survey)
 northAfricaNodes.png: map data © OpenStreetMap contributors, © CARTO; the corridor drawing is Owen Corpening original — all rights reserved
+part10-table-failureMode.csv: Owen Corpening original — all rights reserved
 All other images: Owen Corpening original — all rights reserved
