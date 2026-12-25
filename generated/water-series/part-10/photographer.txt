@@ -1,2 +1,3 @@
 nile-delta-nasa.jpg: Lauren Dauphin, NASA Earth Observatory
+part10-table-failureMode.csv: Owen Corpening
 All other images: Owen Corpening

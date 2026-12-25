@@ -1,3 +1,4 @@
 nile-delta-nasa.jpg: https://science.nasa.gov/earth/earth-observatory/the-nile-deltas-disappearing-farmland-149183/ (file niledeltaurban_oli_2021228_lrg.jpg)
 northAfricaNodes.png: Owen Corpening original map, drawn with Leaflet on OpenStreetMap and CARTO tiles; https://www.openstreetmap.org/copyright
+part10-table-failureMode.csv: Owen Corpening original — the data behind part10-table-failureMode.png, copied from the article's tables folder in oat-content.
 All other images: Owen Corpening original — Water Part X figures: diagrams drawn by generated/image-gaps/make_image_gap_figures.py, and tables and pull quote cards rendered from the article's own text and CSVs.
