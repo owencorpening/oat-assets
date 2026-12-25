@@ -11,7 +11,7 @@ images/
 │   ├── image.png          # screengrab or downloaded image
 │   ├── url.txt            # URL of the source (e.g., Unsplash)
 │   ├── license.txt        # License copy or notes
-│   └── photographer.txt   # Optional, if known
+│   └── photographer.txt   # Who made it (a check requires all three, see AGENTS.md)
 ```
 To get the RAW url of a github image go to the image, right click and select "Copy Image Address"
 

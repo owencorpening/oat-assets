@@ -7,6 +7,10 @@ Before: 235 of 297 image folders lacked a provenance file
 A `url.txt`, `license.txt` or `photographer.txt` was written only when it could
 cover every picture in the folder. What is known about the rest is below.
 
+Since 2026-12-25 a check on GitHub stops new gaps (see [AGENTS.md](../AGENTS.md)).
+`node scripts/check-pictures.mjs --all` also reads what the files say. Run that
+day over all 297 folders, it found nothing new below except the last two items.
+
 ## Look at these first: live articles
 
 1. **CNG Manifesto, Figure 1 (downtown Fresno): replaced 2026-12-24.** Wikimedia Commons [deleted the old photo on 2026-08-10](https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Downtown_Fresno_Skyline_With_Mountains.jpg_and_derivatives) as a copyright violation. The new one is [StJohnsRiverVisalia](https://www.flickr.com/photos/24647609@N05/2609203405) by Ramon Lomeli, CC BY 2.0 (checked on Flickr), in `CNG/manifesto/stJohnsRiverVisalia`. Both copies of the old photo are deleted here. Still showing it: the post on Substack, which hosts its own copy, and this repo's git history.
@@ -93,5 +97,8 @@ Not in a live article:
 - `water-series/common/BrahmaputraRiverMap`: the `.png` is a saved Britannica web page, not a picture. The Commons file it names is CC BY-SA 4.0, by Sagarika keshri.
 - `family-history/armand-bayou-protest/chat-gpt-image-jun-2-2026-03-10-57-pm`, `family-history/armand-bayou-protest/chat-gpt-image-jun-9-2026-01-52-20-pm`, `water-series/part-01-intro/chat-gpt-image-jun-2-2026-08-39-42-pm`: ChatGPT pictures. The license is empty and `url.txt` holds the picture's data instead of an address.
 - `water-series/part-01-intro/forest-landscape`, `water-series/part-01-intro/ocean-wave-pexels`: all three files are empty.
+- `CNG/common/NatGasSymbol` (in the live CNG conversion article): `url.txt` says only "N/A". The other two files say it was made with Gemini.
+
+Too large, but left as it is because an article may link to it: `generated/water-series/part-10/nile-delta-nasa.jpg`, 6.4 MB (new pictures may be up to 5 MB).
 
 Fixed today, confirmed on its Commons page: `water-series/common/DisiWaterConveyance` is CC0, by Eddie Gerald.
