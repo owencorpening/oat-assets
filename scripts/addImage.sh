@@ -1,4 +1,5 @@
 #!/bin/bash
+# Not in use since November 2025: CreditLine saves pictures with their credit, and oat-tools/tools/image-pipeline files them.
 # addImage.sh — organize downloaded image into repo using clipboard JSON
 # Works with Linux/KDE, handles clipboard, prompts for final name
 

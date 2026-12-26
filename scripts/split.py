@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Not in use: Riffkit cuts concerts at the pauses (riffkit --split-concert) and does more. This one needs pydub.
 import os
 from pydub import AudioSegment, silence
 import argparse
