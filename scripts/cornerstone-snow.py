@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Snow variant of the OAT cornerstone, built from the daylight photo.
 
-    python3 cornerstone_snow.py SOURCE_PNG OUT_DIR [--frames 144]
+    python3 scripts/cornerstone-snow.py SOURCE_PNG OUT_DIR [--frames 144]
 
 SOURCE_PNG is brand/oat-cornerstone/oatCornerstoneBuilding.png (1536x1024).
 Writes OUT_DIR/cornerstone-snow.png (the still) and, with --frames > 0,

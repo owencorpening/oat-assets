@@ -1,4 +1,5 @@
 #!/bin/bash
+# Not in use since October 2025, like addImage.sh, which it starts.
 # Native messaging host wrapper for addImage.sh
 
 # Read input from Chrome
