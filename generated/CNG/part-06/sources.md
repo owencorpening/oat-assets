@@ -1,4 +1,4 @@
-# CNG Part 6 (California): charts
+# CNG Part 6 (California): charts and tables
 
 Drawn by OAT on 2026-12-24 with `make_part06_charts.py` (this folder):
 `python3 make_part06_charts.py <this folder>`. Needs matplotlib and Inter.
@@ -34,5 +34,19 @@ image is used.
   row for a later model year is a PC or LDT running on CNG.
 - A certificate on the list doesn't mean the kit is still sold.
 
-The two `part06-table-*.png` files are from an earlier draft. Their figures
-don't hold for California, and the article doesn't use them.
+## part06-table-metric.png and part06-table-payback.png
+
+- Drawn on 2026-12-25 from the CSVs beside them, by "Render Tables from CSV"
+  in `oat-tools/extensions/table-tools`. The CSVs are copies of the article's.
+  This `part06-table-metric.png` replaces one from 2026-06-05 whose figures
+  didn't hold for California.
+- Gasoline: the EIA series above, averaged over the months. Nine months for 2026.
+- Home CNG, 2025: $21.07 per thousand cubic feet, EIA's annual California
+  residential price (https://www.eia.gov/DNAV/NG/hist/n3010ca3A.htm), × 0.12357.
+  2026: the average of the six months EIA had reported, through August. Gas only.
+- Payback, a scenario by OAT: 12,000 miles a year at 25 miles per gallon is 480
+  gallons, times the saving per gallon. $9,000 to $14,000 is a conversion plus a
+  home unit before installation, from estimates of 2013 and earlier.
+
+`part06-table-pollutant.png` is from an earlier draft. Its figures don't hold
+for California, and the article doesn't use it.
