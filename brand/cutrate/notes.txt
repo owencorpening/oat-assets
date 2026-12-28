@@ -1,0 +1,46 @@
+Cutrate — Brand Asset Notes
+=============================
+
+Point your phone at a TV and see how fast the picture changes.
+Endorsed OAT tool: wordmark and cards carry "AN OAT TOOL".
+
+FOLDERS
+-------
+master/     the three sources everything else is made from
+              cutrate-hero(.svg, -512.png, -1024.png)       3D hero, transparent; -dark on an ink rounded square
+              cutrate-icon(.svg, -dark.svg)                 flat plinth tile, 128 grid
+              cutrate-wordmark(.svg, -dark.svg)             icon + name + AN OAT TOOL
+exports/    one file per platform use (see resolution-matrix.md); exports/svg/ holds the vector
+            source of each, so cutrate-export.sh can rebuild the PNG/ICO files on its own
+icon/ wordmark/ banner/ icon-hero/
+            the earlier kit, unchanged; paths already in use keep working
+
+PLATFORMS
+---------
+A phone web page that can be added to the home screen: favicons and app icons, plus the GitHub and link-preview cards. Not an extension, so no store tiles.
+
+COLOUR
+------
+  Olive          #5B6120  Icon face; accent on light
+  Olive deep     #3F4416  Icon lip
+  Olive light    #CDD48E  Accent on dark; dark-mode outline
+  Brass light    #D9A93A  The newest shot; one spot only
+  Ink            #1E2226  Text on light; dark backgrounds
+  Limestone      #F4F1EA  Light backgrounds; text on dark
+
+RULES
+-----
+- Say what it measures: cuts, shot length, flashes. Never call it a medical, safety or compliance test.
+- Nothing in it flashes or strobes. No TV maker’s, network’s or app’s logo or look.
+- Clear space around the icon: one lip height (one eighth of the icon).
+- Small sizes (favicons, toolbar, 16–48 px) use the flat tile; the 3D hero is for 256 px and up.
+
+HOW IT WAS MADE
+---------------
+Drawn in code by the OAT brand-kit generator:
+    export BRAND_KIT_DATE=2026-12-25
+    python3 gen.py    BRANDDIR cutrate       icon/, wordmark/, banner/, brand sheet
+    python3 heroes.py BRANDDIR cutrate       icon-hero/ (3D hero)
+    python3 assets.py BRANDDIR BRANDDIR cutrate   master/, exports/, notes, matrix, script, licence
+Lettering is Source Serif 4 SemiBold and Inter, converted to outlines.
+Made 2026-12-25.
