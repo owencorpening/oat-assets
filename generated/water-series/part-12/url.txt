@@ -1,0 +1,2 @@
+Owen Corpening original — chart and diagrams drawn by make_part12_figures.js in this folder (data and sources: sources.md); pull quote cards rendered from the article's own text by make_part12_cover_quote.js. First added 2026-12-28.
+part12-cover-the1900AdBaseline.jpg: https://commons.wikimedia.org/wiki/File:Stream_from_an_artesian_well_in_Kern_County,_California,_and_herd_of_cattle_LCCN2006679268.jpg (photo; title and watermark added by make_part12_cover_quote.js)
