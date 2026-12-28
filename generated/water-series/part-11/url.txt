@@ -1,1 +1,2 @@
 Owen Corpening original — charts and diagrams drawn by make_part11_figures.js and part11-chart-sidcLevy.html in this folder (data and sources: sources.md); pull quote cards rendered from the article's own text. First added 2026-12-21 in commit 0864952.
+part11-cover-whoBuildsTheBuilders.jpg: https://commons.wikimedia.org/wiki/File:Weston_Aqueduct,_Section_13,_concrete_tunnel_lining,_station_581%2B60,_looking_west,_Weston,_Mass.,_Mar._18,_1903_-_DPLA_-_9d1dab75a148b8574ba3d1c289e73d0b.jpg (photo; title and watermark added by make_part11_cover_quote.js)

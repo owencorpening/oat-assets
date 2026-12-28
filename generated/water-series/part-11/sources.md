@@ -24,4 +24,24 @@ Wording is the article's, shortened. The only numbers are ones the article gives
   parallel lines, the pumping station and the two power supplies illustrate
   those conditions. It shows no real place.
 
-License: OAT's own work.
+## Cover
+
+- `part11-cover-whoBuildsTheBuilders.jpg` (1733 x 1300, the size of Part X's
+  cover): made on 2026-12-28 with `make_part11_cover_quote.js`. Title and
+  subtitle are the article's.
+- Photo: concrete tunnel lining, Weston Aqueduct, Section 13, station 581+60,
+  looking west, Weston, Massachusetts, March 18, 1903. By the Massachusetts
+  Metropolitan Water and Sewerage Board; from Massachusetts Archives through
+  Digital Commonwealth and the Digital Public Library of America.
+  [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Weston_Aqueduct,_Section_13,_concrete_tunnel_lining,_station_581%2B60,_looking_west,_Weston,_Mass.,_Mar._18,_1903_-_DPLA_-_9d1dab75a148b8574ba3d1c289e73d0b.jpg).
+  Public domain in the United States.
+- Changes: cropped, warm tint, darkened behind the text. The unedited photo is
+  in `water-series/part-11/weston-aqueduct-tunnel-1903/`.
+
+## Pull quote card, section 7
+
+- `part11-pullquote-waterSecurityIsCounterinsurgencyByAnother.png`: made with
+  the same script, from the shared card design in oat-tools
+  (`extensions/table-tools/lib/pullquoteCard.js`). No outside imagery.
+
+License: OAT's own work, except the cover photo (public domain).
