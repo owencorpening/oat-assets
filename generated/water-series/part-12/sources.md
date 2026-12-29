@@ -26,6 +26,18 @@ screens. Needs puppeteer (from oat-tools) and Inter. The article has no tables.
   date is Orange County Water District, cited in the article. It shows no real
   place.
 
+## Size comparison (text, not a figure)
+
+- Executive Summary, "Tactical Buffer": what 2,000 km³ looks like.
+  - About four years of the Mississippi: average discharge at the mouth is
+    593,000 cubic feet per second, about 530 km³ a year, so 2,000 km³ is about
+    3.8 years. That excludes the Atchafalaya; the whole system averages 651,000
+    (about 580 km³ a year, 3.4 years). USGS, "Largest Rivers in the United
+    States" (Open-File Report 87-242), <https://pubs.usgs.gov/of/1987/ofr87-242/>.
+  - More than 50 Lake Meads: 28,945,000 acre-feet at elevation 1,221.4 feet,
+    about 35.7 km³, so 2,000 km³ is about 56 of them. Bureau of Reclamation,
+    Hoover Dam FAQ, <https://www.usbr.gov/lc/hooverdam/faqs/lakefaqs.html>.
+
 ## Cover
 
 - `part12-cover-the1900AdBaseline.jpg` (1733 x 1300, the size of Part XI's
