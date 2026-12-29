@@ -1,0 +1,2 @@
+Owen Corpening original — table, chart and diagrams drawn by make_part13_figures.js in this folder (data and sources: sources.md); pull quote cards rendered from the article's own text by make_part13_cover_quote.js. First added 2026-12-29.
+part13-cover-itWasNeverJustAboutWater.jpg: https://www.loc.gov/pictures/item/2017783928/ (photo; title and watermark added by make_part13_cover_quote.js)
