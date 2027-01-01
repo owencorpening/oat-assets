@@ -29,6 +29,7 @@ Old-versus-new sheets for every kit are in this folder (`<kit>.png`), plus
 | reaper-insert-lyrics, reaper-react-bridge | #F07A1A | #8F4410 | #FFB766 |
 | riffkit | #F0282A | #941417 | #FF7A70 |
 | cutrate | #7C9A00 | #485A00 | #CBEA3A |
+| skillsinator | #CC1F8F | #7A1056 | #FF7FCB |
 
 All kits: brass #D9A93A becomes neon gold #FFC21A, ink #1E2226 becomes
 #0A0C0F, limestone stays #F4F1EA. Cheatsheets' granite is a grey, which can't
@@ -73,3 +74,6 @@ neon version so far (`cutrate/neon/icon/`). From `brand/`:
     for f in cutrate/icon/*.png; do
       python3 neon-preview/make/neon.py kit cutrate "$f" "cutrate/neon/icon/$(basename "$f")"
     done
+
+Skillsinator was added the same way on 2027-01-01, icons only
+(`skillsinator/neon/icon/`).
