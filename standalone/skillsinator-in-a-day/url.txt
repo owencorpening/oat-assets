@@ -1,1 +1,4 @@
-Owen Corpening original — screen recordings and screenshot of claude.ai, 2026-12-16
+explore-plugins-skills.png: Owen Corpening original — screen recordings and screenshot of claude.ai, 2026-12-16
+skillsinator-demo.gif: Owen Corpening original — screen recordings and screenshot of claude.ai, 2026-12-16
+upload-plugin.gif: Owen Corpening original — screen recordings and screenshot of claude.ai, 2026-12-16
+skillsinator-cover-1200x630.png: Owen Corpening original — drawn in code by oat-tools tools/brand-kit/article_cover.py, 2026-12-31
