@@ -31,6 +31,7 @@ KITS = {
     'reaper-react-bridge':      (('#6B4A2E', '#4D3520', '#D8B994'), ('#F07A1A', '#8F4410', '#FFB766')),
     'riffkit':                  (('#8B2E2A', '#64201D', '#E8A39A'), ('#F0282A', '#941417', '#FF7A70')),
     'cutrate':                  (('#5B6120', '#3F4416', '#CDD48E'), ('#7C9A00', '#485A00', '#CBEA3A')),
+    'skillsinator':             (('#7A2F5B', '#57213F', '#E3A6C8'), ('#CC1F8F', '#7A1056', '#FF7FCB')),
 }
 
 def load(p):
